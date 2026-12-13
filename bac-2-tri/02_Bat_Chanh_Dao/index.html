@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bát Chánh Đạo</title>
+<meta name="claude:search" content="Interactive Vietnamese-English study page on the Noble Eightfold Path (Bát Chánh Đạo) for Bậc Trì. Read collapsible sections with quick summaries, flip flashcards, take a ten-question quiz, then try drag-and-drop and matching exercises. Soft pastel look; also called a study guide or learning module.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,500&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF6EF;
+  --bg-card:#FFFDF8;
+  --ink:#3E3A34;
+  --ink-soft:#6E6759;
+  --ink-faint:#9A927F;
+  --border:#EFE3D0;
+  --sage:#8FB988;
+  --sage-ink:#3E5C3B;
+  --sage-bg:#E8F1E4;
+  --lotus:#E8A3B0;
+  --lotus-ink:#7A3A44;
+  --lotus-bg:#FBE7EA;
+  --saffron:#E7BA53;
+  --saffron-ink:#6B5220;
+  --saffron-bg:#FBF0D9;
+  --sky:#93BEDB;
+  --sky-ink:#2E5470;
+  --sky-bg:#E5F0F7;
+  --shadow: 0 2px 10px rgba(62,58,52,0.06), 0 1px 2px rgba(62,58,52,0.05);
+  --radius: 18px;
+  color-scheme: light;
+}
+:root:not([data-theme="light"]) { }
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#211E1A;
+    --bg-card:#2A2620;
+    --ink:#F1EAD9;
+    --ink-soft:#C9BFA9;
+    --ink-faint:#938972;
+    --border:#3C362C;
+    --sage:#9DC896;
+    --sage-ink:#DDF0D7;
+    --sage-bg:#31402E;
+    --lotus:#EDB2BE;
+    --lotus-ink:#F7DEE2;
+    --lotus-bg:#402B30;
+    --saffron:#EFC46B;
+    --saffron-ink:#F8E6BC;
+    --saffron-bg:#453A22;
+    --sky:#A4CBE3;
+    --sky-ink:#DDEEF7;
+    --sky-bg:#28384A;
+    --shadow: 0 2px 14px rgba(0,0,0,0.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#211E1A;
+  --bg-card:#2A2620;
+  --ink:#F1EAD9;
+  --ink-soft:#C9BFA9;
+  --ink-faint:#938972;
+  --border:#3C362C;
+  --sage:#9DC896;
+  --sage-ink:#DDF0D7;
+  --sage-bg:#31402E;
+  --lotus:#EDB2BE;
+  --lotus-ink:#F7DEE2;
+  --lotus-bg:#402B30;
+  --saffron:#EFC46B;
+  --saffron-ink:#F8E6BC;
+  --saffron-bg:#453A22;
+  --sky:#A4CBE3;
+  --sky-ink:#DDEEF7;
+  --sky-bg:#28384A;
+  --shadow: 0 2px 14px rgba(0,0,0,0.35);
+  color-scheme: dark;
+}
+*{box-sizing:border-box;}
+html{scroll-padding-top: calc(84px + env(safe-area-inset-top,0px));}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Be Vietnam Pro', -apple-system, 'Segoe UI', sans-serif;
+  line-height:1.65;
+  padding-top: env(safe-area-inset-top,0px);
+  padding-bottom: env(safe-area-inset-bottom,0px);
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,h5{
+  font-family:'Literata', Georgia, 'Times New Roman', serif;
+  font-weight:600;
+  line-height:1.28;
+  margin:0 0 .5em 0;
+  color:var(--ink);
+}
+a{color:var(--sage-ink);}
+p{margin:0 0 1em 0;}
+ul{margin:0 0 1em 0;padding-left:1.3em;}
+li{margin-bottom:.5em;}
+blockquote{
+  margin:0 0 1em 0;
+  padding:.7em 1.1em;
+  border-left:3px solid var(--sage);
+  background:var(--sage-bg);
+  border-radius:0 10px 10px 0;
+  font-style:italic;
+  color:var(--ink-soft);
+}
+.container{max-width:720px;margin:0 auto;padding:0 18px;}
+
+/* ---------- HEADER ---------- */
+header.topbar{
+  position:sticky;
+  top:0;
+  z-index:40;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border);
+  padding-top:env(safe-area-inset-top,0px);
+}
+.topbar-inner{
+  max-width:720px;margin:0 auto;padding:12px 18px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.top-back-btn{
+  display:none;align-items:center;gap:7px;flex-shrink:0;
+  padding:8px 14px 8px 12px;border-radius:999px;border:1.5px solid var(--sage);
+  background:var(--sage-bg);color:var(--sage-ink);
+  cursor:pointer;font-family:inherit;font-weight:700;font-size:13.5px;
+}
+.top-back-btn.show{display:flex;}
+.top-back-btn:active{filter:brightness(0.97);}
+.lang-toggle{
+  margin-left:auto;display:flex;background:var(--bg-card);border:1px solid var(--border);border-radius:999px;padding:3px;flex-shrink:0;
+}
+.lang-toggle button{
+  border:none;background:transparent;padding:6px 12px;border-radius:999px;
+  font-family:inherit;font-weight:700;font-size:13px;color:var(--ink-faint);cursor:pointer;
+  transition:background .2s, color .2s;
+}
+.lang-toggle button.active{background:var(--sage);color:#20331E;}
+.progress-row{max-width:720px;margin:0 auto;padding:0 18px 12px 18px;display:flex;gap:8px;}
+.progress-step{
+  flex:1;display:flex;flex-direction:column;gap:6px;align-items:flex-start;
+}
+.progress-bar{height:6px;width:100%;border-radius:999px;background:var(--border);overflow:hidden;}
+.progress-bar > span{display:block;height:100%;width:0%;background:var(--sage);border-radius:999px;transition:width .35s ease;}
+.progress-label{font-size:11.5px;font-weight:700;color:var(--ink-faint);letter-spacing:.01em;}
+.progress-step.current .progress-label{color:var(--ink);}
+.progress-step.done .progress-bar > span{background:var(--sage);}
+
+main{padding-bottom: calc(104px + env(safe-area-inset-bottom,0px));}
+main.container{padding:22px 18px calc(104px + env(safe-area-inset-bottom,0px)) 18px;}
+
+/* ---------- HERO (stage read only) ---------- */
+.hero{padding:6px 0 22px 0;}
+.hero h1{font-size:26px;letter-spacing:-0.01em;}
+.hero .subtitle{color:var(--ink-soft);font-size:15.5px;margin-top:2px;}
+
+/* ---------- 3-STEP GUIDE ---------- */
+.steps-guide{
+  display:flex;align-items:center;gap:4px;flex-wrap:wrap;
+  margin:18px 0 22px 0;padding:14px;background:var(--bg-card);border:1px solid var(--border);border-radius:16px;
+}
+.steps-guide-title{width:100%;font-size:11.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:2px;}
+.step-chip{display:flex;align-items:center;gap:6px;padding:7px 10px;border-radius:999px;font-size:12.5px;font-weight:700;flex:0 0 auto;white-space:nowrap;}
+.step-chip .step-num{width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;flex-shrink:0;}
+.step-chip.s1{background:var(--sage-bg);color:var(--sage-ink);}
+.step-chip.s1 .step-num{background:var(--sage);color:#20331E;}
+.step-chip.s2{background:var(--lotus-bg);color:var(--lotus-ink);}
+.step-chip.s2 .step-num{background:var(--lotus);color:#4A1F27;}
+.step-chip.s3{background:var(--saffron-bg);color:var(--saffron-ink);}
+.step-chip.s3 .step-num{background:var(--saffron);color:#4A3A10;}
+.step-arrow{color:var(--ink-faint);flex-shrink:0;font-size:14px;}
+@media (max-width:480px){
+  .steps-guide{flex-direction:column;align-items:stretch;}
+  .step-chip{width:100%;}
+  .step-arrow{align-self:center;transform:rotate(90deg);}
+}
+
+/* ---------- ACCORDION SECTIONS ---------- */
+.section-card{
+  background:var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  margin-bottom:14px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  border-left:5px solid var(--accent, var(--sage));
+}
+.section-head{
+  width:100%;
+  display:flex;align-items:center;gap:12px;
+  padding:16px 18px;
+  background:transparent;
+  border:none;
+  cursor:pointer;
+  text-align:left;
+  font-family:inherit;
+  color:var(--ink);
+}
+.section-head .num{
+  flex-shrink:0;
+  width:30px;height:30px;border-radius:50%;
+  background:var(--accent-bg, var(--sage-bg));
+  color:var(--accent-ink, var(--sage-ink));
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:13px;font-family:'Literata',serif;
+}
+.section-head .num{position:relative;}
+.section-head .num.check{background:var(--sage);color:#20331E;}
+/* số mục luôn hiện; dấu tích nhỏ ở góc trên bên phải báo "đã đọc" */
+.section-head .num.check::after{
+  content:'✓';position:absolute;right:-6px;top:-6px;width:11px;height:11px;border-radius:50%;
+  background:var(--sage-ink);color:var(--bg-card);border:2px solid var(--bg-card);box-sizing:content-box;
+  font-family:system-ui,sans-serif;font-size:8px;font-weight:800;line-height:11px;text-align:center;
+}
+.section-head .htitle{flex:1;font-family:'Literata',serif;font-weight:600;font-size:17px;min-width:0;}
+.section-head .chev{flex-shrink:0;transition:transform .25s ease;color:var(--ink-faint);}
+.section-card.open .chev{transform:rotate(180deg);}
+.section-body{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .35s ease;
+}
+.section-card.open .section-body{max-height:none;}
+.section-body-inner{padding:0 18px 20px 18px;font-size:15.5px;color:var(--ink-soft);}
+.section-body-inner h4{font-size:16.5px;color:var(--ink);margin-top:1.1em;}
+.section-body-inner h5{font-size:15px;color:var(--ink);margin-top:1em;}
+.section-body-inner strong{color:var(--ink);}
+.section-body-inner .callout{
+  background:var(--saffron-bg);border:1px solid var(--saffron);border-radius:12px;padding:12px 14px;margin:0 0 1em 0;
+  font-size:14.5px;
+}
+.section-body-inner .callout strong{color:var(--saffron-ink);}
+.collapse-btn{
+  display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:18px;
+  padding:10px 14px;border-radius:12px;border:1px dashed var(--border);background:transparent;
+  font-family:inherit;font-weight:700;font-size:13px;color:var(--ink-faint);cursor:pointer;
+}
+.collapse-btn:hover{color:var(--ink-soft);border-color:var(--ink-faint);}
+.thinker{border-top:1px dashed var(--border);padding-top:14px;margin-top:14px;}
+.thinker:first-of-type{border-top:none;margin-top:0;padding-top:0;}
+.thinker h4{margin-bottom:.4em;}
+.thinker .meta{font-weight:400;color:var(--ink-faint);font-size:.85em;}
+.thinker .critique{background:var(--lotus-bg);border-radius:10px;padding:10px 12px;font-size:14px;}
+.thinker .critique strong{color:var(--lotus-ink);}
+
+/* ---------- MINI ACCORDION (nested, inside Part 3) ---------- */
+.mini-acc{
+  border:1px solid var(--border);
+  border-radius:14px;
+  margin:14px 0;
+  background:color-mix(in srgb, var(--bg-card) 60%, var(--bg) 40%);
+  overflow:hidden;
+}
+.mini-head{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:12px 14px;background:transparent;border:none;cursor:pointer;text-align:left;
+  font-family:'Literata',serif;font-weight:600;font-size:15px;color:var(--ink);
+}
+.mini-chev{flex-shrink:0;color:var(--ink-faint);transition:transform .25s ease;}
+.mini-acc.open > .mini-head .mini-chev{transform:rotate(180deg);}
+.mini-body{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.mini-acc.open > .mini-body{max-height:none;}
+.mini-body-inner{padding:0 14px 14px 14px;font-size:15px;}
+.mini-acc .mini-acc{background:transparent;border-color:var(--border);}
+.mini-acc .mini-acc .mini-head{font-size:14.5px;font-weight:600;}
+
+/* ---------- TIMELINE ---------- */
+.timeline-wrap{margin:18px 0 22px 0;padding:16px 14px 14px 14px;background:var(--sky-bg);border-radius:16px;border:1px solid var(--sky);}
+.timeline-title{font-size:12.5px;font-weight:700;color:var(--sky-ink);text-transform:uppercase;letter-spacing:.02em;margin-bottom:12px;}
+.timeline-track{display:flex;overflow-x:auto;gap:0;padding-bottom:6px;-webkit-overflow-scrolling:touch;}
+.timeline-node{flex:0 0 auto;width:132px;display:flex;flex-direction:column;align-items:flex-start;position:relative;padding-right:14px;cursor:pointer;background:none;border:none;text-align:left;font-family:inherit;}
+.timeline-node .tl-line{position:absolute;top:7px;left:0;width:100%;height:2px;background:var(--sky);}
+.timeline-node:last-child .tl-line{width:0;}
+.timeline-node .tl-dot{width:14px;height:14px;border-radius:50%;background:var(--sky-ink);border:3px solid var(--sky-bg);position:relative;z-index:2;margin-bottom:8px;}
+.timeline-node .tl-year{font-size:11.5px;font-weight:700;color:var(--sky-ink);}
+.timeline-node .tl-name{font-size:12.5px;font-weight:600;color:var(--ink);margin-top:1px;line-height:1.25;}
+.timeline-node .tl-idea{font-size:11px;color:var(--ink-soft);margin-top:2px;line-height:1.3;}
+
+/* ---------- BACK TO TOP (flash/quiz) ---------- */
+.back-top-row{display:flex;justify-content:flex-start;margin-bottom:10px;}
+.back-top-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:transparent;border:1px solid var(--border);border-radius:999px;
+  padding:6px 12px;font-size:12.5px;font-weight:700;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+}
+
+.table-wrap{overflow-x:auto;margin-bottom:1em;-webkit-overflow-scrolling:touch;}
+table.glossary{border-collapse:collapse;width:100%;min-width:0;font-size:14px;}
+table.glossary th{
+  text-align:left;background:var(--sage-bg);color:var(--sage-ink);
+  padding:9px 10px;font-family:'Literata',serif;font-weight:600;font-size:13px;
+  position:sticky;top:0;
+}
+table.glossary td{padding:9px 10px;border-top:1px solid var(--border);vertical-align:top;}
+table.glossary tr:nth-child(odd){background:color-mix(in srgb, var(--bg-card) 60%, var(--bg) 40%);}
+
+ul.refs{padding-left:1.1em;font-size:14.5px;color:var(--ink-soft);}
+ul.refs li{margin-bottom:.65em;}
+
+.fn-ref{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:19px;height:19px;border-radius:50%;
+  background:var(--sky-bg);color:var(--sky-ink);
+  font-size:10.5px;font-weight:700;border:1px solid var(--sky);
+  cursor:pointer;vertical-align:super;margin:0 1px;
+  font-family:'Be Vietnam Pro',sans-serif;padding:0;
+}
+
+/* ---------- CONTINUE BAR ---------- */
+.continue-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:35;
+  background:color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter:blur(10px);
+  border-top:1px solid var(--border);
+  padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px)) 18px;
+}
+.continue-bar-inner{max-width:720px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;}
+.continue-status{font-size:13px;color:var(--ink-faint);font-weight:600;}
+.btn{
+  border:none;border-radius:999px;padding:12px 22px;font-weight:700;font-size:14.5px;
+  font-family:'Be Vietnam Pro',sans-serif;cursor:pointer;
+  background:var(--sage);color:#20331E;
+  transition:transform .15s ease, opacity .15s ease, box-shadow .15s ease;
+  box-shadow:0 4px 14px rgba(143,185,136,.35);
+}
+.btn:disabled{opacity:.4;cursor:not-allowed;box-shadow:none;}
+.btn:not(:disabled):active{transform:scale(.97);}
+.btn.secondary{background:transparent;color:var(--ink-soft);box-shadow:none;border:1px solid var(--border);}
+
+/* ---------- MODAL (footnotes) ---------- */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(30,26,20,.45);
+  display:flex;align-items:flex-end;justify-content:center;z-index:100;
+  opacity:0;pointer-events:none;transition:opacity .2s ease;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto;}
+.modal-sheet{
+  background:var(--bg-card);border-radius:20px 20px 0 0;max-width:560px;width:100%;
+  padding:20px 22px calc(22px + env(safe-area-inset-bottom,0px)) 22px;
+  transform:translateY(20px);transition:transform .25s ease;
+  box-shadow:0 -6px 24px rgba(0,0,0,.15);
+  max-height:70vh;overflow-y:auto;
+}
+.modal-backdrop.show .modal-sheet{transform:translateY(0);}
+@media (min-width:640px){
+  .modal-backdrop{align-items:center;}
+  .modal-sheet{border-radius:20px;}
+}
+.modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;}
+.modal-head .tag{font-size:12px;font-weight:700;color:var(--sky-ink);background:var(--sky-bg);padding:3px 9px;border-radius:999px;}
+.modal-close{background:var(--border);border:none;width:28px;height:28px;border-radius:50%;font-size:15px;cursor:pointer;color:var(--ink);}
+.modal-body{font-size:15px;color:var(--ink-soft);}
+
+/* ---------- FLASHCARDS ---------- */
+.stage-panel{min-height:50vh;}
+.flash-wrap{display:flex;flex-direction:column;align-items:center;padding-top:6px;}
+.flash-scene{width:100%;max-width:480px;height:clamp(200px, 40vh, 340px);perspective:1700px;margin-bottom:16px;}
+.flash-counter{font-size:13px;font-weight:700;color:var(--ink-faint);margin-bottom:10px;}
+
+.flash-card{
+  position:relative;width:100%;height:100%;cursor:pointer;
+  transform-style:preserve-3d;
+}
+.flash-card.flipped{transform:rotateY(180deg);}
+@keyframes flipToBack{
+  0%{transform:rotateY(0deg) scale(1);}
+  45%{transform:rotateY(100deg) scale(1.07);}
+  100%{transform:rotateY(180deg) scale(1);}
+}
+@keyframes flipToFront{
+  0%{transform:rotateY(180deg) scale(1);}
+  45%{transform:rotateY(80deg) scale(1.07);}
+  100%{transform:rotateY(0deg) scale(1);}
+}
+.flash-card.flip-to-back{animation:flipToBack .58s cubic-bezier(.3,.1,.3,1) both;}
+.flash-card.flip-to-front{animation:flipToFront .58s cubic-bezier(.3,.1,.3,1) both;}
+.flash-card:active{filter:brightness(0.98);}
+.flash-face{
+  position:absolute;inset:0;backface-visibility:hidden;
+  border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+  text-align:center;padding:26px;box-shadow:0 10px 26px rgba(62,58,52,.12), 0 2px 8px rgba(62,58,52,.06);border:1px solid var(--border);
+  overflow-y:auto;
+}
+.flash-face-content{margin:auto 0;width:100%;}
+.flash-face.front{background:var(--bg-card);}
+.flash-face.back{background:var(--accent-bg, var(--sage-bg));border-color:var(--accent, var(--sage));transform:rotateY(180deg);}
+.flash-face::after{
+  content:'';position:absolute;left:0;right:0;bottom:0;height:28px;border-radius:0 0 20px 20px;pointer-events:none;
+  background:linear-gradient(to bottom, transparent, var(--bg-card));
+}
+.flash-face.back::after{background:linear-gradient(to bottom, transparent, var(--accent-bg, var(--sage-bg)));}
+.flash-face .kicker{font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--ink-faint);margin-bottom:14px;}
+.flash-face.back .kicker{color:var(--accent-ink, var(--sage-ink));opacity:.75;}
+.flash-face .term{font-family:'Literata',serif;font-size:22px;font-weight:600;color:var(--ink);}
+.flash-face .term-repeat{font-family:'Literata',serif;font-size:18px;font-weight:700;color:var(--accent-ink, var(--sage-ink));margin-bottom:10px;}
+.flash-face .def{font-size:18px;font-weight:600;color:var(--accent-ink, var(--sage-ink));line-height:1.6;}
+.flash-face .tap-hint{display:block;margin-top:18px;font-size:12px;color:var(--ink-faint);}
+.flash-nav{display:flex;align-items:center;gap:16px;}
+.flash-dot-row{display:flex;gap:5px;flex-wrap:wrap;max-width:280px;justify-content:center;margin-top:12px;}
+.flash-dot{width:7px;height:7px;border-radius:50%;background:var(--border);}
+.flash-dot.seen{background:var(--sage);}
+.flash-dot.current{background:var(--lotus);}
+.iconbtn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--bg-card);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);
+}
+.iconbtn:disabled{opacity:.35;cursor:not-allowed;}
+
+/* ---------- QUIZ ---------- */
+.quiz-progress{font-size:13px;font-weight:700;color:var(--ink-faint);margin-bottom:10px;}
+.quiz-q{font-family:'Literata',serif;font-size:19px;font-weight:600;margin-bottom:16px;}
+.quiz-options{display:flex;flex-direction:column;gap:10px;margin-bottom:20px;}
+.quiz-option{
+  text-align:left;padding:13px 16px;border-radius:14px;border:1.5px solid var(--border);
+  background:var(--bg-card);font-family:inherit;font-size:15px;color:var(--ink);cursor:pointer;
+  transition:border-color .15s, background .15s;
+}
+.quiz-option.selected{border-color:var(--sage);background:var(--sage-bg);}
+.quiz-option.correct{border-color:var(--sage);background:var(--sage-bg);}
+.quiz-option.wrong{border-color:var(--lotus);background:var(--lotus-bg);}
+.quiz-explain{
+  background:var(--sky-bg);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--sky-ink);margin-bottom:14px;
+}
+.quiz-dot-row{display:flex;gap:6px;margin-bottom:18px;flex-wrap:wrap;}
+.quiz-dot{width:26px;height:26px;border-radius:8px;background:var(--border);border:none;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:var(--ink-faint);font-family:inherit;cursor:pointer;}
+.quiz-dot.answered{background:var(--sage-bg);color:var(--sage-ink);}
+.quiz-dot.current{outline:2px solid var(--sage);outline-offset:1px;}
+.quiz-retry-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:transparent;border:1px dashed var(--border);border-radius:999px;
+  padding:8px 14px;font-family:inherit;font-weight:700;font-size:12.5px;color:var(--ink-faint);
+  cursor:pointer;margin-bottom:16px;
+}
+.retake-btn{margin-top:18px;background:var(--saffron);color:#4A3A10;box-shadow:0 4px 14px rgba(231,186,83,.35);display:inline-flex;align-items:center;gap:7px;}
+
+
+/* ---------- SECTION SUMMARY (v2) ---------- */
+.summary-bar{padding:0 18px 12px 18px;display:flex;}
+.summary-btn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:7px 14px;border-radius:999px;border:1.5px solid var(--saffron);
+  background:var(--saffron-bg);color:var(--saffron-ink);
+  font-family:inherit;font-weight:700;font-size:13px;cursor:pointer;
+}
+.summary-btn:active{filter:brightness(.97);}
+.summary-btn .sb-chev{transition:transform .2s ease;}
+.summary-btn.on .sb-chev{transform:rotate(180deg);}
+.summary-panel{
+  margin:0 18px 14px 18px;padding:14px 16px;border-radius:14px;
+  background:var(--saffron-bg);border:1px solid var(--saffron);
+  font-size:15px;color:var(--saffron-ink);line-height:1.65;
+}
+.summary-panel .sp-tag{font-size:11.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;opacity:.8;margin-bottom:6px;display:block;}
+.summary-panel p:last-of-type,.summary-panel ul:last-of-type{margin-bottom:.4em;}
+.summary-panel strong{color:var(--ink);}
+.summary-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+.summary-actions button{
+  padding:6px 12px;border-radius:999px;border:1px solid var(--saffron);background:transparent;
+  color:var(--saffron-ink);font-family:inherit;font-weight:700;font-size:12.5px;cursor:pointer;
+}
+
+/* ---------- QUIZ LEVEL PICKER (v2) ---------- */
+.level-intro{font-family:'Literata',serif;font-size:20px;font-weight:600;margin:4px 0 6px 0;}
+.level-sub{font-size:14px;color:var(--ink-soft);margin-bottom:16px;}
+.level-card{
+  display:block;width:100%;text-align:left;margin-bottom:12px;padding:16px 18px;border-radius:16px;
+  border:1.5px solid var(--lvl, var(--sage));background:var(--lvl-bg, var(--sage-bg));color:var(--lvl-ink, var(--sage-ink));
+  font-family:inherit;cursor:pointer;
+}
+.level-card:disabled{opacity:.6;cursor:not-allowed;border-style:dashed;}
+.level-card:not(:disabled):active{transform:scale(.99);}
+.level-card .lv-name{font-family:'Literata',serif;font-size:17px;font-weight:700;display:flex;align-items:center;gap:8px;}
+.level-card .lv-meta{font-size:13px;font-weight:600;margin-top:4px;opacity:.85;}
+.level-card .lv-desc{font-size:14px;margin-top:6px;color:var(--ink-soft);}
+.level-chip{
+  display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:700;margin-bottom:10px;
+  background:var(--lvl-bg, var(--sage-bg));color:var(--lvl-ink, var(--sage-ink));border:1px solid var(--lvl, var(--sage));
+}
+.lvl-medium{--lvl:var(--sage);--lvl-bg:var(--sage-bg);--lvl-ink:var(--sage-ink);}
+.lvl-advanced{--lvl:var(--lotus);--lvl-bg:var(--lotus-bg);--lvl-ink:var(--lotus-ink);}
+.shuffle-note{font-size:12.5px;color:var(--ink-faint);margin-top:6px;display:flex;align-items:center;gap:6px;}
+.results-actions{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:18px;}
+.results-actions .btn{margin-top:0;}
+.btn.lotus{background:var(--lotus);color:#4A1F27;box-shadow:0 4px 14px rgba(232,163,176,.35);}
+
+/* ---------- RESULTS ---------- */
+.results{text-align:center;padding:20px 0 10px 0;}
+.results .big-emoji{font-size:56px;display:block;margin-bottom:6px;}
+.results h2{font-size:22px;}
+.results .score{font-family:'Literata',serif;font-size:40px;font-weight:700;color:var(--sage-ink);margin:6px 0 2px 0;}
+.results .congrats{
+  margin-top:16px;background:var(--saffron-bg);border:1px solid var(--saffron);border-radius:16px;
+  padding:18px 20px;font-size:16px;font-weight:600;color:var(--saffron-ink);line-height:1.5;
+}
+.results .review-title{margin-top:26px;font-family:'Literata',serif;font-size:16px;text-align:left;}
+.review-item{text-align:left;background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:12px 14px;margin-top:10px;font-size:14px;}
+.review-item .q{font-weight:700;margin-bottom:4px;}
+.review-item .a-correct{color:var(--sage-ink);}
+.review-item .a-wrong{color:var(--lotus-ink);}
+
+/* ---------- CONFETTI & FIREWORKS ---------- */
+.confetti-piece{
+  position:fixed;top:-20px;z-index:200;border-radius:2px;pointer-events:none;
+  animation:confetti-fall linear forwards;
+}
+@keyframes confetti-fall{
+  to{transform:translateY(110vh) rotate(var(--rot));opacity:.9;}
+}
+.spark{
+  position:fixed;z-index:201;border-radius:50%;pointer-events:none;
+  animation:spark-burst ease-out forwards;
+}
+@keyframes spark-burst{
+  0%{transform:translate(0,0) scale(1);opacity:1;}
+  100%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0;}
+}
+.results .big-emoji{animation:emoji-pop .6s cubic-bezier(.2,1.4,.4,1);}
+@keyframes emoji-pop{
+  0%{transform:scale(0.3);opacity:0;}
+  60%{transform:scale(1.15);opacity:1;}
+  100%{transform:scale(1);}
+}
+
+@media (max-width:420px){
+  .hero h1{font-size:22px;}
+}
+
+ol{margin:0 0 1em 0;padding-left:1.5em;}
+.mini-body-inner blockquote{font-style:normal;}
+@media (max-width:480px){
+  .flash-scene{height:clamp(250px, 56vh, 430px);}
+  .flash-face{padding:18px 16px;}
+  .flash-face .kicker{margin-bottom:8px;}
+  .flash-face .term{font-size:20px;}
+  .flash-face .term-repeat{font-size:16px;margin-bottom:8px;}
+  .flash-face .def{font-size:15.5px;font-weight:500;line-height:1.5;}
+  .flash-face .tap-hint{margin-top:10px;}
+  table.glossary td, table.glossary th{padding:6px 4px;font-size:12.5px;overflow-wrap:anywhere;}
+}
+/* ---------- practice stage ---------- */
+.ex-title{font-family:'Literata',serif;font-size:17px;font-weight:700;margin:6px 0 10px;line-height:1.4;}
+.ex-sub{font-family:'Be Vietnam Pro',system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--ink-faint);}
+.ex-view{position:sticky;top:110px;z-index:5;border:1.5px solid var(--sky);background:var(--sky-bg);color:var(--ink);border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:14.5px;line-height:1.5;min-height:64px;max-height:132px;overflow-y:auto;}
+.ex-view-empty{color:var(--ink-faint);font-size:13.5px;}
+.ex-grid{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px;}
+.ex-left{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:8px;}
+.ex-right{flex:0 0 108px;}
+.ex-grid.finished .ex-left{flex:1 1 100%;}
+.ex-bucket{border:2px dashed var(--border);border-radius:14px;padding:9px 10px;background:var(--bg-card);cursor:pointer;transition:border-color .15s, background .15s;}
+.ex-bucket.row{display:flex;align-items:center;gap:8px;}
+.ex-bucket.row .ex-bhead{flex:1 1 auto;margin:0;min-width:0;overflow-wrap:anywhere;}
+.ex-bucket.row .ex-slotbox{flex:0 0 auto;}
+.ex-bucket.sel{border-color:var(--sky);background:var(--sky-bg);border-style:solid;}
+.ex-bucket.full{cursor:default;border-style:solid;border-color:var(--sage);}
+.ex-bucket.wrong{border-color:var(--lotus);background:var(--lotus-bg);animation:exShake .4s;}
+.ex-bhead{font-weight:700;font-size:14px;line-height:1.4;margin-bottom:6px;color:var(--ink);}
+.ex-slotbox{display:flex;flex-wrap:wrap;gap:6px;min-height:40px;align-items:center;}
+.ex-q{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;border:2px dashed var(--border);color:var(--ink-faint);font-weight:700;}
+.ex-let{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--border);background:var(--bg-card);color:var(--ink);font-family:inherit;font-size:17px;font-weight:700;padding:0;}
+.ex-let.pick{cursor:grab;}
+.ex-let.pick:active{cursor:grabbing;}
+.ex-let.sel{border-color:var(--sky);background:var(--sky-bg);box-shadow:0 0 0 2px var(--sky);}
+.ex-let.wrong{border-color:var(--lotus);background:var(--lotus-bg);animation:exShake .4s;}
+.ex-let.ok{border-color:var(--sage);background:var(--sage-bg);color:var(--sage-ink);width:40px;height:40px;cursor:help;}
+.ex-let.used{opacity:.35;border-style:dashed;cursor:default;}
+.ex-letters{display:flex;flex-wrap:wrap;gap:8px;}
+.ex-poolhead{font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--ink-faint);margin-bottom:8px;line-height:1.3;}
+.ex-chip{display:block;width:100%;text-align:left;font-family:inherit;font-size:14.5px;line-height:1.45;padding:9px 12px;border-radius:12px;border:1.5px solid var(--border);background:var(--bg-card);color:var(--ink);margin:0 0 8px;}
+.ex-chip.ok{border-color:var(--sage);background:var(--sage-bg);color:var(--sage-ink);margin-bottom:6px;}
+.ex-tip{position:fixed;z-index:60;display:none;background:var(--ink);color:var(--bg-card);border-radius:10px;padding:9px 12px;font-size:14px;line-height:1.45;box-shadow:0 8px 24px rgba(62,58,52,.28);pointer-events:none;}
+.ex-hint{min-height:20px;font-size:13px;color:var(--sky-ink);margin-bottom:8px;}
+.ex-done{background:var(--sage-bg);color:var(--sage-ink);border-radius:12px;padding:10px 14px;font-weight:700;margin:8px 0;}
+.ex-miss{font-size:12.5px;color:var(--ink-faint);margin-bottom:12px;}
+.ex-actions{display:flex;flex-direction:column;align-items:center;gap:10px;}
+.ex-actions .btn{margin-top:0;}
+@media (max-width:480px){ .ex-right{flex-basis:100px;} .ex-let{width:42px;height:42px;} }
+@keyframes exShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="top-back-btn" id="topBackBtn" onclick="goToRead()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span id="topBackLabel">Đọc tài liệu</span>
+    </button>
+    <div class="lang-toggle" role="group" aria-label="Ngôn ngữ / Language">
+      <button id="btnLangVi" class="active" onclick="setLang('vi')">VI</button>
+      <button id="btnLangEn" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+  <div class="progress-row">
+    <div class="progress-step" data-stage="read">
+      <span class="progress-label" data-i18n-label="read"></span>
+      <span class="progress-bar"><span id="pbRead"></span></span>
+    </div>
+    <div class="progress-step" data-stage="flash">
+      <span class="progress-label" data-i18n-label="flash"></span>
+      <span class="progress-bar"><span id="pbFlash"></span></span>
+    </div>
+    <div class="progress-step" data-stage="quiz">
+      <span class="progress-label" data-i18n-label="quiz"></span>
+      <span class="progress-bar"><span id="pbQuiz"></span></span>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div id="stageRead" class="stage-panel"></div>
+  <div id="stageFlash" class="stage-panel" style="display:none;"></div>
+  <div id="stageQuiz" class="stage-panel" style="display:none;"></div>
+  <div id="stagePractice" class="stage-panel" style="display:none;"></div>
+</main>
+
+<div class="continue-bar" id="continueBar">
+  <div class="continue-bar-inner">
+    <span class="continue-status" id="continueStatus"></span>
+    <button class="btn" id="continueBtn"></button>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="fnModal" onclick="closeFn(event)">
+  <div class="modal-sheet" onclick="event.stopPropagation()">
+    <div class="modal-head">
+      <span class="tag" id="fnTag">Ghi chú</span>
+      <button class="modal-close" onclick="closeFn()">✕</button>
+    </div>
+    <div class="modal-body" id="fnBody"></div>
+  </div>
+</div>
+
+<script id="artifact-data" type="application/json">{"meta": {"title": {"vi": "Bát Chánh Đạo", "en": "The Noble Eightfold Path"}, "subtitle": {"vi": "Tài liệu tu học bậc Trì", "en": "Study document, Bậc Trì"}, "kicker": {"vi": "GĐPT · Bậc Trì", "en": "GĐPT · Bậc Trì"}}, "sections": [{"id": "smuctieu", "title": {"vi": "Mục tiêu học tập", "en": "Learning Objectives"}, "html": {"vi": "<p>Sau bài này, Anh Chị có thể:</p><ul>\n<li><p>Trình bày ý nghĩa Trung đạo và tám chi phần của Bát Chánh Đạo theo ba nhóm Tuệ – Giới – Định.</p></li>\n<li><p>Phân biệt hai thứ tự: Bát Chánh Đạo khởi đầu từ Tuệ, còn Tam học đi từ Giới → Định → Tuệ.</p></li>\n<li><p>Áp dụng ít nhất một chi phần vào đời sống hằng ngày và sinh hoạt Đoàn.</p></li>\n<li><p>Hướng dẫn đoàn sinh một hoạt động ngắn dựa trên Bát Chánh Đạo.</p></li>\n</ul>", "en": "<p>After this lesson, you will be able to:</p><ul>\n<li><p>Explain the meaning of the Middle Way (Trung đạo) and the eight factors (chi phần) of the Noble Eightfold Path (Bát Chánh Đạo), arranged in the three groups Wisdom – Ethical Conduct – Concentration (Tuệ – Giới – Định).</p></li>\n<li><p>Distinguish the two orders: the Noble Eightfold Path begins with Wisdom, while the Threefold Training (Tam học) goes from Ethical Conduct → Concentration → Wisdom.</p></li>\n<li><p>Apply at least one factor to daily life and to Đoàn activities.</p></li>\n<li><p>Guide the Đoàn sinh through a short activity based on the Noble Eightfold Path.</p></li>\n</ul>"}, "noNum": true}, {"id": "svitri", "title": {"vi": "Bài này nằm ở đâu trên con đường tu học?", "en": "Where Does This Lesson Fit on the Path of Study and Practice?"}, "html": {"vi": "<p>Ở bậc Kiên, Anh Chị đã biết tên tám chi phần và ba nhóm Tuệ – Giới – Định qua bài Đại cương và mục đích Phật pháp.</p><p>Ở bậc Trì, bài Tứ Diệu Đế đã giới thiệu Bát Chánh Đạo như Đạo đế, và bài Chánh niệm tỉnh thức đã đi sâu vào một chi phần. Bài này đi sâu vào toàn bộ con đường: vì sao gọi là Trung đạo, tám chi phần nâng đỡ nhau ra sao, và người Huynh trưởng đem con đường ấy vào đời sống và sinh hoạt Đoàn như thế nào.</p><p>Lên bậc Định, Anh Chị sẽ học lại Bát Chánh Đạo trong hệ thống 37 phẩm trợ đạo.</p>", "en": "<p>At the Kiên level (Bậc Kiên), you learned the names of the eight factors and the three groups Wisdom – Ethical Conduct – Concentration through the lesson Overview and Purpose of the Buddha-Dharma (Đại cương và mục đích Phật pháp).</p><p>At the Trì level (Bậc Trì), the lesson on the Four Noble Truths (Tứ Diệu Đế) introduced the Noble Eightfold Path as the Truth of the Path (Đạo đế), and the lesson on Mindful Awareness (Chánh niệm tỉnh thức) went deeper into one of its factors. This lesson looks in depth at the whole path: why it is called the Middle Way, how the eight factors support one another, and how a Huynh trưởng brings this path into daily life and Đoàn activities.</p><p>At the Định level (Bậc Định), you will study the Noble Eightfold Path again within the system of the 37 aids to awakening (37 phẩm trợ đạo).</p>"}, "noNum": true}, {"id": "s1", "title": {"vi": "DẪN NHẬP: KHỔ ĐAU VÀ LỐI RA TỪ BÊN TRONG", "en": "INTRODUCTION: SUFFERING AND THE WAY OUT FROM WITHIN"}, "html": {"vi": "<p>Người trẻ gốc Việt ở châu Âu lớn lên giữa hai nền văn hóa: một bên là sự năng động, tự do và tinh thần phản biện của phương Tây, một bên là những giá trị gia đình, văn hóa và tâm linh Việt. Giữa thông tin tràn ngập, áp lực học hành, công việc và những so sánh trên mạng xã hội, nhiều khi chúng ta thấy mình như đi đường mà không có bản đồ.</p><p>Mỗi người, mỗi hệ thống tư tưởng có cách riêng để giải quyết khổ đau. Nhiều cách tìm lối ra ở những điều kiện bên ngoài như của cải, địa vị hay hoàn cảnh xã hội. Phật giáo nhìn vào chính con người: khổ đau sinh ra từ cách tâm ta tiếp nhận và bám víu vào cuộc đời, nên lối ra cũng phải bắt đầu từ chính tâm mình.</p><p>Theo cách nhìn của Phật giáo, khổ gắn liền với <strong>cảm thọ</strong> (Pāli: <em>vedanā</em>), tức cảm giác dễ chịu, khó chịu hay trung tính. Nhưng không phải cứ có cảm thọ là khổ. Khổ khởi lên khi ta <strong>chấp thủ</strong> (<em>upādāna</em>), tức bám chặt vào cảm thọ: muốn giữ mãi điều dễ chịu, muốn đẩy ngay điều khó chịu, trong khi mọi cảm thọ đều vô thường.</p><p>Trong bài pháp đầu tiên, Đức Phật kể <strong>tám nỗi khổ:</strong> sinh, già, bệnh, chết, gần người mình không ưa, xa người mình thương, cầu mà không được, và năm thủ uẩn là khổ. Con đường Ngài chỉ ra để nhận diện rõ tám nỗi khổ, hiểu đúng bản chất của khổ đau và chuyển hóa nó qua tu tập, cho đến khi khổ chấm dứt, chính là Bát Chánh Đạo.</p>", "en": "<p>Young people of Vietnamese origin in Europe grow up between two cultures: on one side, the dynamism, freedom, and critical spirit of the West; on the other, Vietnamese family, cultural, and spiritual values. Amid an overflow of information, pressure from studies and work, and comparisons on social media, we often feel as though we are walking without a map.</p><p>Every person and every system of thought has its own way of addressing suffering. Many look for the way out in external conditions such as wealth, status, or social circumstances. Buddhism turns inward to the human mind itself: suffering arises from the way our mind receives life and clings to it, so the way out must also begin in our own mind.</p><p>In the Buddhist view, suffering is tied to feeling (cảm thọ; Pāli: vedanā), that is, a pleasant, unpleasant, or neutral sensation. But not every feeling is suffering. Suffering arises when we cling (chấp thủ; upādāna), that is, hold tightly to a feeling: wanting to keep what is pleasant forever and to push away what is unpleasant right away, even though all feelings are impermanent (vô thường).</p><p>In his first teaching, the Buddha described the eight kinds of suffering: birth, aging, illness, death, being with those we dislike, being apart from those we love, not getting what we seek, and the five aggregates of clinging (năm thủ uẩn) themselves. The path he pointed out is to recognize these eight kinds of suffering clearly, understand the true nature of suffering, and transform it through practice until suffering comes to an end: that path is the Noble Eightfold Path.</p>"}, "summary": {"vi": "<ul><li>Khổ sinh ra từ cách tâm bám víu cuộc đời; lối ra bắt đầu từ chính tâm.</li><li>Khổ khởi lên khi ta chấp thủ: bám chặt vào cảm thọ, vô thường cho là thường.</li><li>Đức Phật kể tám nỗi khổ trong Tứ Diệu Đế, bài pháp đầu tiên ở vườn Lộc Uyển.</li><li>Con đường chuyển hóa khổ là Bát Chánh Đạo.</li></ul>", "en": "<ul><li>Suffering arises from how the mind receives and clings to life; the way out begins there.</li><li>Suffering arises when we cling: holding tightly to feelings, taking the impermanent to be permanent.</li><li>In the Four Noble Truths, his first teaching at the Deer Park, the Buddha described eight kinds of suffering.</li><li>The path that transforms suffering is the Noble Eightfold Path.</li></ul>"}}, {"id": "s2", "title": {"vi": "BÁT CHÁNH ĐẠO LÀ TRUNG ĐẠO", "en": "THE NOBLE EIGHTFOLD PATH IS THE MIDDLE WAY"}, "html": {"vi": "<div class=\"mini-acc\" data-mid=\"s2-1\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">2.1. Tên gọi và nguồn gốc</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p><strong>Bát Chánh Đạo</strong> (Pāli: <em>ariya aṭṭhaṅgika magga</em>) là con đường cao quý gồm tám chi phần: <strong>Chánh kiến, Chánh tư duy, Chánh ngữ, Chánh nghiệp, Chánh mạng, Chánh tinh tấn, Chánh niệm và Chánh định.</strong></p><p>Đức Phật giảng con đường này ngay trong bài pháp đầu tiên cho năm anh em Kiều Trần Như tại vườn Lộc Uyển. Ngài gọi tám chi phần ấy là <strong>Trung đạo</strong> (<em>majjhimā paṭipadā</em>).</p></div></div></div><div class=\"mini-acc\" data-mid=\"s2-2\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">2.2. Hai cực đoan</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Trung đạo là con đường tránh hai cực đoan:</p><ul>\n<li><p><strong>Đắm say dục lạc:</strong> tìm hết khổ bằng cách chiều theo mọi ham muốn. Nhưng ham muốn càng được chiều thì càng lớn, và chúng ta càng bị cảm giác dắt đi.</p></li>\n<li><p><strong>Khổ hạnh ép xác:</strong> tìm hết khổ bằng cách hành hạ thân mình. Thân kiệt sức, nhưng gốc của khổ là tham ái trong tâm thì vẫn còn nguyên.</p></li>\n</ul><p>Đức Phật từng trải qua cả đời sống nhung lụa của một vị thái tử lẫn sáu năm khổ hạnh rừng già, và thấy cả hai đều không đưa đến an tịnh, giác ngộ. Ngày nay, hai cực đoan ấy hiện ra qua việc chạy theo mua sắm, giải trí, lượt thích trên mạng xã hội; hoặc ép mình học, làm, tập luyện đến kiệt sức (<em>burnout</em>) và tự dằn vặt quá mức.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s2-3\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">2.3. Vì sao gọi là \"chánh\"?</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>\"Chánh\" nghĩa là đúng — đúng với quy luật vô thường, duyên sanh, nghiệp báo. Đi theo con đường này thì khổ vơi dần, như uống đúng thuốc thì bệnh tật thuyên giảm. Trung đạo không phải thái độ \"ba phải\" hay \"làm gì cũng vừa phải\", mà là sự nỗ lực không ngừng làm điều THIỆN, nỗ lực bỏ hẳn hay ngăn ngừa không cho điều BẤT THIỆN phát sinh. Bằng cách hoàn thiện dần mọi hoạt động của tâm: từ cách nhìn, nghĩ, nói và làm, Bát Chánh Đạo chính là con đường giúp chúng ta chuyển hóa từ khổ đau đến một đời sống an lạc, cao quý.</p></div></div></div>", "en": "<div class=\"mini-acc\" data-mid=\"s2-1\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">2.1. Name and Origin</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>The Noble Eightfold Path (Pāli: ariya aṭṭhaṅgika magga) is the noble path of eight factors: Right View (Chánh kiến), Right Thought (Chánh tư duy), Right Speech (Chánh ngữ), Right Action (Chánh nghiệp), Right Livelihood (Chánh mạng), Right Effort (Chánh tinh tấn), Right Mindfulness (Chánh niệm), and Right Concentration (Chánh định).</p><p>The Buddha taught this path in his very first teaching, to the five Kiều Trần Như brothers at the Deer Park (Vườn Lộc Uyển). He called these eight factors the Middle Way (majjhimā paṭipadā).</p></div></div></div><div class=\"mini-acc\" data-mid=\"s2-2\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">2.2. The Two Extremes</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>The Middle Way is the path that avoids two extremes:</p><ul>\n<li><p><strong>Indulgence in sensual pleasure (đắm say dục lạc):</strong> seeking an end to suffering by giving in to every desire. But the more desire is indulged, the larger it grows, and the more we are led around by our sensations.</p></li>\n<li><p><strong>Self-mortification (khổ hạnh ép xác):</strong> seeking an end to suffering by tormenting our own bodies. The body is worn out, yet the root of suffering, craving (tham ái) in the mind, remains fully intact.</p></li>\n</ul><p>The Buddha himself lived both the luxurious life of a prince and six years of asceticism in the wild forest, and found that neither led to peace or awakening (giác ngộ). Today, these two extremes appear as chasing after shopping, entertainment, and likes on social media; or as pushing ourselves to study, work, or train until exhaustion (burnout) and reproaching ourselves excessively.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s2-3\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">2.3. Why Is It Called “Right”?</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>“Right” (chánh) means correct—correct in accord with the laws of impermanence, dependent origination (duyên sanh), and karma and its results (nghiệp báo). When we walk this path, suffering gradually lessens, just as illness subsides when we take the right medicine. The Middle Way is not an attitude of “agreeing with everyone” or “doing everything in moderation,” but a ceaseless effort to do what is WHOLESOME (thiện), and to abandon completely, or prevent from arising, what is UNWHOLESOME (bất thiện). The Noble Eightfold Path helps us gradually perfect every activity of the mind—how we see, think, speak, and act—and so be transformed from suffering into a peaceful, noble life.</p></div></div></div>"}, "summary": {"vi": "<ul><li>Bát Chánh Đạo là con đường cao quý gồm tám chi phần, Đức Phật gọi là Trung đạo.</li><li>Trung đạo tránh hai cực đoan: đắm say dục lạc và khổ hạnh ép xác.</li><li>\"Chánh\" nghĩa là đúng với quy luật vô thường, duyên sanh, nghiệp báo.</li><li>Trung đạo không phải \"ba phải\", mà là nỗ lực không ngừng làm thiện, ngăn bất thiện.</li></ul>", "en": "<ul><li>The Noble Eightfold Path is the noble path of eight factors, called the Middle Way.</li><li>The Middle Way avoids two extremes: indulgence in sensual pleasure and self-mortification.</li><li>\"Right\" means correct in accord with the laws of impermanence, dependent origination, and karma and its results.</li><li>Not \"agreeing with everyone\", the Middle Way is ceaseless effort to do the wholesome, prevent the unwholesome.</li></ul>"}}, {"id": "s3", "title": {"vi": "TÁM CHI PHẦN", "en": "THE EIGHT FACTORS"}, "html": {"vi": "<p>Mỗi chi phần dưới đây có ba phần: Phần định nghĩa, phần giải thích, và một ví dụ trong đời sống người Huynh trưởng.</p><div class=\"mini-acc\" data-mid=\"s3-1\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.1. Chánh kiến (sammā-diṭṭhi): thấy đúng</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Chánh kiến là hiểu rõ Tứ Diệu Đế: khổ, nguyên nhân của khổ, sự hết khổ và con đường hết khổ. Người có chánh kiến thấy rõ:</p><ul>\n<li><p>Khổ do nhiều điều kiện (<strong>duyên</strong>) hợp thành nên vô thường và có thể chuyển hóa.</p></li>\n<li><p>Gốc của khổ là tham ái, bám giữ; khi tham ái lắng xuống thì an lạc có mặt.</p></li>\n<li><p>Con đường chuyển hóa khổ là Bát Chánh Đạo.</p></li>\n</ul><p>Ta không thể xóa bỏ vô thường vì đó là bản chất vạn vật, nhưng có thể buông tham ái - như không ngăn được trời mưa, song có thể thôi đòi trời nắng mãi.</p><p>Chánh kiến không phải thuộc lòng giáo lý, mà được rèn luyện qua ba bước: <strong>văn</strong> (nghe đọc), <strong>tư</strong> (suy ngẫm) và <strong>tu</strong> (thực tập tự chứng). Bước đầu chỉ cần tin sâu nhân quả, Tam Bảo và khả năng chuyển hóa khổ đau.</p><p><em>Ví dụ:</em> Giữa tin giả trên mạng, chánh kiến giúp ta kiểm chứng sự việc như nó đang là, không để định kiến che mắt. Khi hai đoàn sinh giận nhau, Huynh trưởng không vội quy lỗi mà giúp các em thấy nguyên nhân sâu hơn phía sau.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-2\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.2. Chánh tư duy (sammā-saṅkappa): ý hướng đúng</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Chánh tư duy gồm ba ý hướng: buông bớt ham muốn (<strong>ly dục</strong>), không giận ghét (<strong>vô sân</strong>) và không làm hại (<strong>bất hại</strong>). Ý nghĩ đi trước lời nói và hành động. Nuôi ý nghĩ hiền hòa giúp tâm yên và giảm ngăn cách với người khác. Mâu thuẫn giải quyết bằng áp đặt chỉ sinh thêm mâu thuẫn mới; giải quyết bằng thiện ý và đối thoại mới thay đổi được tình trạng — như câu <em>\"tâm bình thì thế giới bình\"</em>.</p><p><em>Ví dụ:</em> Trong buổi họp Ban Huynh trưởng, ta bực mình vì một anh chị thiếu hợp tác. Chánh tư duy giúp ta nhận diện cơn bực ấy, chuyển sang tìm giải pháp chung cho đơn vị thay vì trách móc.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-3\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.3. Chánh ngữ (sammā-vācā): lời nói đúng</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Lời nói phản chiếu nội tâm. Chánh ngữ là tránh bốn lối nói:</p><ul>\n<li><p><strong>Nói dối (Vọng ngữ):</strong> nói sai sự thật để lừa dối, che lỗi hay hại người; quen dối người cũng dễ tự dối mình.</p></li>\n<li><p><strong>Nói lưỡi hai chiều (Lưỡng thiệt):</strong> nói xấu bên này với bên kia để gây chia rẽ.</p></li>\n<li><p><strong>Nói lời thô ác (Ác khẩu):</strong> lời cộc cằn, cay nghiệt lúc giận, dễ biến bạn thành thù.</p></li>\n<li><p><strong>Nói lời phù phiếm, không lợi ích (Ỷ ngữ):</strong> lời vô ích, nịnh hót, chuyện phiếm làm tâm xao động.</p></li>\n</ul><p>Mặt tích cực của chánh ngữ là nói lời chân thật, hòa nhã, có ích và biết lắng nghe. Đức Phật dạy người học đạo khi gặp nhau thì hoặc bàn chuyện đạo, hoặc giữ im lặng cao quý. <em>Kinh Pháp Cú</em> (kệ 100) dạy: một lời ý nghĩa, nghe xong lòng được an, còn hơn ngàn lời vô ích.</p><p><em>Ví dụ:</em> Khi đoàn sinh kể chuyện gây xích mích, Huynh trưởng nghe hai phía, khuyên nhủ một cách công tâm và không truyền tin đồn. Trên nhóm chat Đoàn, không chia sẻ tin chưa kiểm chứng cũng là giữ chánh ngữ.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-4\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.4. Chánh nghiệp (sammā-kammanta): hành động đúng</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Nghiệp là hành động có chủ ý. Chánh nghiệp là tránh sát sinh, trộm cắp và tà hạnh trong dục (quan hệ tình cảm sai trái); mặt tích cực là bảo vệ sự sống, rộng lượng sẻ chia, chung thủy và trong sạch. Đây là nền tảng đạo đức đặt trên lòng từ bi, giữ bình an cho bản thân, gia đình và xã hội.</p><p><em>Ví dụ:</em> Khi tổ chức trại, Huynh trưởng phân loại rác, trả lại đất trại sạch hơn lúc đến, bảo vệ cây cỏ và nhắc đoàn sinh không lãng phí thức ăn, nước uống.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-5\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.5. Chánh mạng (sammā-ājīva): nuôi sống đúng</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Chánh mạng là không chọn nghề nghiệp gây hại và mưu sinh chân chính. Người tại gia không nên buôn bán năm thứ: vũ khí, con người, thịt, chất say và chất độc. Nghề bất thiện vừa làm tổn thương người khác, vừa nuôi lớn tham, sân, si nơi mình. Nói gọn, chánh mạng là kiếm sống không đi ngược lòng từ bi.</p><p><em>Ví dụ:</em> Dù làm lập trình, thiết kế hay tiếp thị, Huynh trưởng giữ đạo đức nghề nghiệp: không tạo ứng dụng cố ý gây nghiện, không quảng cáo sai sự thật. Sinh viên đi làm thêm cũng tự hỏi: công việc này có làm hại ai không?</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-6\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.6. Chánh tinh tấn (sammā-vāyāma): nỗ lực đúng</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Chánh tinh tấn là bốn điều mà người Phật tử siêng năng, đều đặn thực hành không để đứt đoạn:</p><ol>\n<li><p><strong>Ngăn ác chưa sanh</strong> (<em>Ác vị sanh, sử bất sanh</em>): Tinh tấn giữ tâm tỉnh táo, dùng trí tuệ soi xét nhân quả để ngăn chặn không cho các ý niệm, thói quen hoặc hành vi bất thiện/ác pháp chưa xuất hiện được nảy sinh.</p></li>\n<li><p><strong>Đoạn trừ ác đã sanh</strong> (<em>Ác dĩ sanh, sử trừ đoạn</em>): Tinh tấn dùng sự sám hối, ý chí và tư duy đúng đắn để chấm dứt, tiêu trừ những điều ác, phiền não hoặc thói hư tật xấu đã lỡ phát sinh trong thân, khẩu, ý.</p></li>\n<li><p><strong>Phát sinh thiện chưa sanh</strong> (<em>Thiện vị sanh, sử phát sanh</em>): Tinh tấn thúc đẩy, hành động và tạo điều kiện để các phẩm chất tốt đẹp, lòng từ bi, trí tuệ hoặc việc thiện chưa có được khởi sinh.</p></li>\n<li><p><strong>Phát triển thiện đã sanh</strong> (<em>Thiện dĩ sanh, sử tăng trưởng</em>): Tinh tấn nuôi dưỡng, gìn giữ và mở rộng các việc thiện, công đức hoặc năng lực giác ngộ đã có ngày càng lớn mạnh thêm.</p></li>\n</ol><p>Đây là năng lượng biến hiểu biết thành hành động thực tế.</p><p><em>Ví dụ:</em> Huynh trưởng chủ động làm mới giáo án để bài học sinh động hơn (khởi điều thiện), và kiên nhẫn hít thở mỗi khi sắp nổi nóng với đoàn sinh hiếu động (ngăn điều xấu chưa sinh).</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-7\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.7. Chánh niệm (sammā-sati): nhận biết đúng</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Nhận biết đúng là nhìn rõ thân, cảm giác, tâm và những gì đang hiện ra trong tâm, với lòng siêng năng, biết rõ và không quên, để dẹp bớt ham muốn và buồn phiền. Kinh dùng một hình ảnh ví dụ: chánh niệm là <strong>người gác cổng</strong> của thành trì. Người gác cổng biết ai vào ai ra, cho người tốt vào và chặn kẻ xấu. Khác với \"mindfulness\" chỉ để bớt căng thẳng, chánh niệm trong Bát Chánh Đạo luôn đi cùng thấy đúng và cố gắng đúng.</p><p>Chánh niệm là an trú trong bốn niệm xứ: <strong>Thân, Thọ, Tâm, Pháp</strong> (<em>Tứ Niệm Xứ</em>). Bốn cách quán này là bước nhìn sâu hơn, để sửa bốn cái thấy lộn ngược: cho thân là sạch, cảm giác là vui lâu dài, tâm là không đổi, và có một cái tôi riêng. Bắc Tông tóm gọn thành bốn phép quán:</p><ul>\n<li><p>Quán thân không sạch <em>(quán thân bất tịnh),</em></p></li>\n<li><p>Quán cảm giác là khổ <em>(quán thọ là khổ),</em></p></li>\n<li><p>Quán tâm luôn đổi thay <em>(quán tâm vô thường),</em></p></li>\n<li><p>Quán mọi vật không có cái tôi riêng <em>(quán pháp vô ngã)</em>.</p></li>\n</ul><p>Lưu ý: <em>\"quán thọ là khổ\"</em> không có nghĩa mọi cảm giác đều đau khổ, mà để thấy cảm giác nào cũng mong manh, bất toàn nếu ta bám víu; còn <em>\"quán thân bất tịnh\"</em> giúp bớt đắm say thân xác, chứ không ghét bỏ thân mình.</p><p>Chánh niệm như ngọn đèn soi sáng, giúp ta thoát khỏi quên lãng, biết rõ mình đang làm gì và làm nền tảng cho chánh định.</p><p><em>Ví dụ:</em> Trước buổi họp căng thẳng, dành vài phút theo dõi hơi thở giúp ta bình tĩnh, sáng suốt hơn. Giữa ngày bận rộn, chỉ cần tự hỏi: <em>\"Mình đang làm gì đây?\"</em></p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-8\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.8. Chánh định (sammā-samādhi): tâm định đúng</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Định là tâm lắng yên và chuyên chú vào một đối tượng.</p><p><em>Kinh Pāli</em> định nghĩa chánh định là bốn tầng thiền (<em>jhāna</em>): tâm lìa dục và các điều bất thiện, lần lượt đi qua hỷ, lạc, đến xả và nhất tâm.</p><p>Hán tạng diễn đạt gọn hơn: chánh định là tâm an trụ, không tán loạn, vững chắc, lắng yên, chuyên nhất.</p><p>Muốn tâm an trụ thì không thể trói mình vào ham muốn, nên chìa khóa của định là buông bớt tham ái. Tâm càng yên càng thấy rõ, càng thấy rõ lại càng dễ buông. <em>Kinh Chuyển Pháp Luân</em> ghi lời Đức Phật sau khi giác ngộ: <em>\"Sự giải thoát của Ta là không lay chuyển\"</em> (<em>akuppā me vimutti</em>).</p><p>Ta có thể tập định qua việc theo dõi hơi thở, an trú Tứ Niệm Xứ, quán nhân duyên hay từ bi, giúp tâm trong sáng, vững vàng làm nền cho đời sống an vui.</p><p><em>Ví dụ:</em> Trước buổi sinh hoạt hay trước một phiên họp của Ban Huynh trưởng, Huynh trưởng ngồi yên vài phút, theo dõi hơi thở cho tâm bớt tán loạn rồi mới bắt đầu. Nhờ vậy, trong buổi sinh hoạt ta có mặt trọn vẹn với đoàn sinh; trong buổi họp ta lắng nghe ý kiến của anh chị em mà không vội phản ứng hay mải nghĩ điều mình sắp nói. Đây mới là bước tập đầu tiên của định, nhưng đủ để tâm quen dần với sự lắng yên và chuyên chú.</p></div></div></div>", "en": "<p>Each factor below has three parts: the definition, the explanation, and an example from the life of a Huynh trưởng.</p><div class=\"mini-acc\" data-mid=\"s3-1\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.1. Right View (sammā-diṭṭhi – Chánh Kiến): Seeing Rightly</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Right View is a clear understanding of the Four Noble Truths: suffering, the cause of suffering, the end of suffering, and the path to the end of suffering. A person with Right View sees clearly that:</p><ul>\n<li><p>Suffering is made up of many conditions (duyên) coming together, so it is impermanent and can be transformed.</p></li>\n<li><p>The root of suffering is craving and holding on; when craving settles, peace is present.</p></li>\n<li><p>The path that transforms suffering is the Noble Eightfold Path.</p></li>\n</ul><p>We cannot remove impermanence, because it is the nature of all things, but we can let go of craving—like being unable to stop the rain, yet able to stop demanding that the sun shine forever.</p><p>Right View does not mean memorizing doctrine; it is trained through three steps: listening (văn: hearing and reading), reflecting (tư: thinking things over), and practicing (tu: practicing so as to realize it for ourselves). At the start, it is enough to have deep faith in cause and effect (nhân quả), the Three Jewels (Tam Bảo), and the possibility of transforming suffering.</p><p><em>Example:</em> Amid fake news online, Right View helps us verify things as they actually are, without letting prejudice cloud our eyes. When two Đoàn sinh are angry with each other, the Huynh trưởng does not rush to assign blame but helps them see the deeper causes behind it.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-2\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.2. Right Thought (sammā-saṅkappa – Chánh Tư Duy): Right Intention</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Right Thought consists of three intentions: letting go of desire (ly dục), not harboring anger or hatred (vô sân), and not causing harm (bất hại). Thoughts come before words and actions. Cultivating gentle thoughts calms the mind and lessens the distance between us and others. Conflicts settled by forcing our will only breed new conflicts; only when they are resolved through goodwill and dialogue can the situation truly change—as in the saying “a peaceful mind makes a peaceful world.”</p><p><em>Example:</em> In a meeting of the Ban Huynh trưởng, we are irritated by a fellow Huynh trưởng who is not cooperating. Right Thought helps us recognize that irritation and turn toward finding a solution for the whole unit instead of blaming.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-3\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.3. Right Speech (sammā-vācā – Chánh Ngữ): Speaking Rightly</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Our words reflect our inner world. Right Speech means avoiding four kinds of speech:</p><ul>\n<li><p><strong>False speech (Vọng ngữ):</strong> saying what is untrue in order to deceive, to hide one’s faults, or to harm others; if we grow used to deceiving others, we also easily deceive ourselves.</p></li>\n<li><p><strong>Divisive speech (Lưỡng thiệt):</strong> speaking ill of one side to the other in order to create division.</p></li>\n<li><p><strong>Harsh speech (Ác khẩu):</strong> rude, bitter words spoken in anger, which easily turn friends into enemies.</p></li>\n<li><p><strong>Idle chatter (Ỷ ngữ):</strong> pointless words, flattery, and idle talk that stir up the mind.</p></li>\n</ul><p>The positive side of Right Speech is to speak words that are truthful, gentle, and helpful, and to know how to listen. The Buddha taught that when those who study the path meet, they should either discuss the Dharma or keep a noble silence. The Dhammapada (Kinh Pháp Cú, verse 100) teaches: a single meaningful word that brings peace to the listener is better than a thousand useless words.</p><p><em>Example:</em> When a Đoàn sinh tells a story that stirs up friction, the Huynh trưởng listens to both sides, advises them impartially, and does not pass on rumors. In the Đoàn chat group, not sharing unverified information is also keeping Right Speech.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-4\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.4. Right Action (sammā-kammanta – Chánh Nghiệp): Acting Rightly</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Karma (nghiệp) is intentional action. Right Action means avoiding taking life, stealing, and sexual misconduct (tà hạnh trong dục; that is, improper romantic relationships); its positive side is protecting life, sharing generously, fidelity, and purity. This is an ethical foundation built on compassion (từ bi), keeping peace for ourselves, our families, and society.</p><p><em>Example:</em> When organizing a camp, the Huynh trưởng sorts the waste, leaves the campsite cleaner than it was found, protects the plants and trees, and reminds the Đoàn sinh not to waste food and drink.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-5\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.5. Right Livelihood (sammā-ājīva – Chánh Mạng): Earning a Living Rightly</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Right Livelihood means not choosing a harmful occupation and earning one’s living honestly. Lay people should not trade in five things: weapons, human beings, meat, intoxicants, and poisons. An unwholesome livelihood both hurts others and feeds greed, hatred, and delusion (tham, sân, si) within oneself. In short, Right Livelihood is making a living without going against compassion.</p><p><em>Example:</em> Whether working in programming, design, or marketing, the Huynh trưởng keeps to professional ethics: not creating apps deliberately designed to be addictive, not advertising falsely. Students with part-time jobs also ask themselves: does this work harm anyone?</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-6\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.6. Right Effort (sammā-vāyāma – Chánh Tinh Tấn): Striving Rightly</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Right Effort consists of four practices that a Buddhist carries out diligently and steadily, without interruption:</p><ol>\n<li><p><strong>Preventing unwholesome states that have not yet arisen (Ác vị sanh, sử bất sanh):</strong> Effort keeps the mind alert and uses wisdom to examine cause and effect. In this way, unwholesome thoughts, habits, or behaviors (ác pháp) that have not yet appeared are prevented from arising.</p></li>\n<li><p><strong>Eliminating unwholesome states that have already arisen (Ác dĩ sanh, sử trừ đoạn):</strong> Effort uses repentance (sám hối), willpower, and right thinking to end and remove the unwholesome states, afflictions (phiền não), or bad habits that have already arisen in body, speech, and mind (thân, khẩu, ý).</p></li>\n<li><p><strong>Arousing the wholesome that has not yet arisen (Thiện vị sanh, sử phát sanh):</strong> Effort means encouraging, acting, and creating the conditions for fine qualities, compassion, wisdom, or wholesome deeds that do not yet exist to arise.</p></li>\n<li><p><strong>Developing the wholesome that has already arisen (Thiện dĩ sanh, sử tăng trưởng):</strong> Effort nurtures, protects, and expands the wholesome deeds, merit (công đức), or capacity for awakening that are already present, so that they grow ever stronger.</p></li>\n</ol><p>This is the energy that turns understanding into practical action.</p><p><em>Example:</em> The Huynh trưởng takes the initiative to refresh the lesson plan so the lesson is livelier (arousing the wholesome), and patiently takes a breath whenever they are about to lose their temper with an energetic Đoàn sinh (preventing unwholesome reactions from arising).</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-7\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.7. Right Mindfulness (sammā-sati – Chánh Niệm): Knowing Rightly</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Knowing rightly means clearly observing the body, feelings, mind, and whatever is appearing in the mind, with diligence, clear awareness, and without forgetting, in order to overcome craving and distress. The suttas use an image as an illustration: Right Mindfulness is the gatekeeper of a fortress. The gatekeeper knows who comes in and who goes out, lets good people in and keeps harmful ones out. Unlike “mindfulness” used only to reduce stress, Right Mindfulness in the Noble Eightfold Path always goes together with seeing rightly and striving rightly.</p><p>Right Mindfulness means dwelling in the Four Foundations of Mindfulness (Tứ Niệm Xứ): Body (thân), Feelings (thọ), Mind (tâm), and Mental Phenomena (pháp). These four ways of contemplating are a step toward looking more deeply, in order to correct four inverted views: taking the body to be clean, feelings to be lastingly pleasant, the mind to be unchanging, and believing there is a separate self. The Northern tradition (Bắc Tông) sums them up as four contemplations:</p><ul>\n<li><p>Contemplating the unattractiveness of the body (quán thân bất tịnh),</p></li>\n<li><p>Contemplating feelings as suffering (quán thọ là khổ),</p></li>\n<li><p>Contemplating the mind as ever-changing (quán tâm vô thường),</p></li>\n<li><p>Contemplating all things as having no separate self (quán pháp vô ngã).</p></li>\n</ul><p>Note: “contemplating feelings as suffering” does not mean that every feeling is painful, but that we see how fragile and imperfect every feeling is when we cling to it; and “contemplating the unattractiveness of the body” helps us become less infatuated with the body, not despise or reject our own body.</p><p>Right Mindfulness is like a lamp that lights the way, helping us escape forgetfulness and know clearly what we are doing, and serving as the foundation for Right Concentration.</p><p><em>Example:</em> Before a tense meeting, taking a few minutes to follow the breath helps us become calmer and more clear-headed. In the middle of a busy day, we only need to ask ourselves: “What am I doing right now?”</p></div></div></div><div class=\"mini-acc\" data-mid=\"s3-8\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">3.8. Right Concentration (sammā-samādhi – Chánh Định): A Rightly Concentrated Mind</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Concentration is a mind that is calm and focused on a single object.</p><p>The Pāli suttas define Right Concentration as the four levels of absorption (jhāna; bốn tầng thiền): the mind, secluded from desire and unwholesome states, passes in turn through joy (hỷ) and happiness (lạc), to equanimity (xả) and one-pointedness (nhất tâm).</p><p>The Chinese canon (Hán tạng) puts it more briefly: Right Concentration is a mind that dwells steadily, undistracted, firm, calm, and single-minded.</p><p>For the mind to dwell steadily, we cannot bind ourselves to desire, so the key to concentration is letting go of craving. The calmer the mind, the more clearly it sees; the more clearly it sees, the easier it is to let go. The Sutta on Setting the Wheel of the Dharma in Motion (Kinh Chuyển Pháp Luân) records the Buddha’s words after his awakening: “My liberation is unshakable” (akuppā me vimutti).</p><p>We can practice concentration by following the breath, dwelling in the Four Foundations of Mindfulness, contemplating causes and conditions (quán nhân duyên) or compassion, making the mind clear and steady as a foundation for a peaceful, happy life.</p><p><em>Example:</em> Before an activity session or a meeting of the Ban Huynh trưởng, the Huynh trưởng sits quietly for a few minutes, following the breath so the mind becomes less scattered, and only then begins. As a result, during the activity session we are fully present with the Đoàn sinh; during the meeting we listen to our fellow Huynh trưởng without rushing to react or being absorbed in what we are about to say. This is only a first step in practicing concentration, but it is enough to let the mind grow used to stillness and focus.</p></div></div></div>"}, "summary": {"vi": "<ul><li>Chánh kiến là hiểu rõ Tứ Diệu Đế.</li><li>Chánh tư duy gồm ba ý hướng: ly dục, vô sân, bất hại.</li><li>Chánh ngữ, Chánh nghiệp, Chánh mạng: lời nói, việc làm, nghề nghiệp đúng.</li><li>Chánh tinh tấn là bốn điều siêng năng thực hành, biến hiểu biết thành hành động.</li><li>Chánh niệm là an trú Tứ Niệm Xứ; Chánh định là tâm an trụ, lắng yên, chuyên nhất.</li></ul>", "en": "<ul><li>Right View is a clear understanding of the Four Noble Truths.</li><li>Right Thought: letting go of desire, not harboring anger or hatred, not causing harm.</li><li>Right Speech, Right Action, Right Livelihood: right words, deeds, and way of earning a living.</li><li>Right Effort is four practices done diligently, turning understanding into action.</li><li>Right Mindfulness dwells in the Four Foundations of Mindfulness; Right Concentration is a calm, single-minded mind.</li></ul>"}}, {"id": "s4", "title": {"vi": "TÁM CHI PHẦN NÂNG ĐỠ NHAU", "en": "THE EIGHT FACTORS SUPPORT ONE ANOTHER"}, "html": {"vi": "<p>Tám chi phần thường được xếp thành ba nhóm, như ba chân của một cái kiềng:</p><div class=\"table-wrap\"><table class=\"glossary\">\n<tbody>\n<tr>\n<td><strong>Nhóm</strong></td>\n<td><strong>Chi phần</strong></td>\n<td><strong>Vai trò</strong></td>\n</tr>\n<tr>\n<td><strong>Tuệ</strong></td>\n<td>Chánh kiến, Chánh tư duy</td>\n<td>Thấy đúng hướng và có ý hướng đúng</td>\n</tr>\n<tr>\n<td><strong>Giới</strong></td>\n<td>Chánh ngữ, Chánh nghiệp, Chánh mạng</td>\n<td>Giữ lời nói, việc làm, cách sống trong sạch</td>\n</tr>\n<tr>\n<td><strong>Định</strong></td>\n<td>Chánh tinh tấn, Chánh niệm, Chánh định</td>\n<td>Rèn tâm vững vàng, an tịnh</td>\n</tr>\n</tbody>\n</table></div><p>Trong <strong>Tam học</strong>, thứ tự là <strong>Giới – Định – Tuệ</strong>: giữ giới giúp thân khẩu điều hòa nên tâm dễ định; tâm định sáng suốt thì tuệ phát sinh. Đây là thứ tự của <strong>kết quả</strong> tu tập.</p><p>Còn <strong>Bát Chánh Đạo</strong> đặt <strong>Tuệ</strong> lên đầu vì đây là thứ tự của <strong>người bắt đầu lên đường</strong>: Chánh kiến là tấm bản đồ, Chánh tư duy là ý muốn khởi hành. Có hai yếu tố này, việc giữ giới và tu định mới đi đúng hướng.</p><p><strong>Chánh kiến, Chánh tinh tấn và Chánh niệm</strong> luôn đi kèm, hỗ trợ mọi chi phần khác. Ví dụ với Chánh ngữ: Chánh kiến giúp phân biệt lời đúng – sai; Chánh tinh tấn giúp bỏ lời sai, tập lời đúng; Chánh niệm giữ ta tỉnh thức ngay lúc nói.</p>", "en": "<p>The eight factors are usually arranged in three groups, like the three legs of a tripod:</p><div class=\"table-wrap\"><table class=\"glossary\">\n<thead>\n<tr class=\"header\">\n<th><strong>Group</strong></th>\n<th><strong>Factors</strong></th>\n<th><strong>Role</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Wisdom (Tuệ)</td>\n<td>Right View, Right Thought</td>\n<td>Seeing in the right direction and having the right intention</td>\n</tr>\n<tr>\n<td>Ethical Conduct (Giới)</td>\n<td>Right Speech, Right Action, Right Livelihood</td>\n<td>Keeping speech, actions, and way of life pure</td>\n</tr>\n<tr>\n<td>Concentration (Định)</td>\n<td>Right Effort, Right Mindfulness, Right Concentration</td>\n<td>Training the mind to be steady and peaceful</td>\n</tr>\n</tbody>\n</table></div><p>In the Threefold Training, the order is Ethical Conduct – Concentration – Wisdom: keeping the precepts (giữ giới) brings body and speech into harmony so that the mind settles easily; when a settled mind is clear, wisdom arises. This is the order of the results of practice.</p><p>The Noble Eightfold Path, on the other hand, puts Wisdom first, because this is the order for someone just setting out on the road: Right View is the map, and Right Thought is the wish to set out. Only with these two elements can keeping the precepts and cultivating concentration go in the right direction.</p><p>Right View, Right Effort, and Right Mindfulness always go together and support all the other factors. Taking Right Speech as an example: Right View helps us tell right words from wrong; Right Effort helps us give up wrong words and practice right words; Right Mindfulness keeps us aware at the very moment we speak.</p>"}, "summary": {"vi": "<ul><li>Tám chi phần xếp thành ba nhóm: Tuệ, Giới, Định, như ba chân của cái kiềng.</li><li>Tam học đi từ Giới – Định – Tuệ: thứ tự của kết quả tu tập.</li><li>Bát Chánh Đạo đặt Tuệ lên đầu: thứ tự của người bắt đầu lên đường.</li><li>Chánh kiến, Chánh tinh tấn, Chánh niệm đi kèm và hỗ trợ mọi chi phần khác.</li></ul>", "en": "<ul><li>The eight factors form three groups: Wisdom, Ethical Conduct, Concentration, like three legs of a tripod.</li><li>The Threefold Training goes Ethical Conduct – Concentration – Wisdom: the order of results.</li><li>The Noble Eightfold Path puts Wisdom first: the order for someone just setting out.</li><li>Right View, Right Effort, and Right Mindfulness go together and support all other factors.</li></ul>"}}, {"id": "s5", "title": {"vi": "BÁT CHÁNH ĐẠO TRONG ĐỜI SỐNG NGƯỜI TẠI GIA VÀ NGƯỜI HUYNH TRƯỞNG", "en": "THE NOBLE EIGHTFOLD PATH IN THE LIFE OF LAY PEOPLE AND OF THE HUYNH TRƯỞNG"}, "html": {"vi": "<p>Người tại gia sống giữa nhiều ràng buộc và cám dỗ nên càng cần Bát Chánh Đạo, miễn là thực hành hợp hoàn cảnh:</p><ul>\n<li><p><strong>Nhóm Tuệ:</strong> học hỏi cùng thầy và bạn đạo để nắm vững Tứ Diệu Đế, nhân quả nghiệp báo; có quy y Tam Bảo và giữ giới. Một bàn thờ Phật nhỏ tại nhà giúp nhắc nhớ hướng đi mỗi ngày.</p></li>\n<li><p><strong>Nhóm Giới:</strong> tập dừng lại tự hỏi trước khi nói và làm: <em>điều này có đúng không, tâm mình đang yên hay xao động?</em> Nếu xao động, hãy thở sâu vài hơi cho cảm xúc lắng xuống rồi mới phản hồi.</p></li>\n<li><p><strong>Nhóm Định:</strong> mỗi ngày dành tối thiểu 15 phút (sáng hoặc tối) ngồi yên theo dõi hơi thở nơi tĩnh lặng.</p></li>\n</ul><div class=\"mini-acc\" data-mid=\"s5-1\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">5.1. Bố thí: tập buông xả trong đời thường</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Với người tại gia, <strong>bố thí</strong> (cho đi và sẻ chia) là cách tập buông xả thiết thực nhất. Tuy không phải chánh định, bố thí giúp tâm dễ lắng yên theo cả hai truyền thống Nam Tông và Bắc Tông:</p><ul>\n<li><p><em>Kinh Pāli</em>: khi nhớ lại việc bố thí chân thành, tâm không bị tham, sân, si chi phối; lòng hoan hỷ, thân nhẹ nhàng và dễ đi vào định.</p></li>\n<li><p><em>Kinh Kim Cang</em> (Đại thừa): Bồ-tát bố thí mà không bám chấp vào \"tôi là người cho\", \"người nhận\" hay chấp vào \"vật cho\" - đó chính là thực tập buông xả.</p></li>\n</ul><p>Mỗi ngày, tùy khả năng, ta có thể thực hành <strong>tài thí</strong> (chia sẻ vật chất, công sức), <strong>pháp thí</strong> (chia sẻ hiểu biết lành mạnh) hoặc <strong>vô úy thí</strong> (giúp người bớt sợ hãi, lo âu).</p></div></div></div><div class=\"mini-acc\" data-mid=\"s5-2\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">5.2. Người Huynh trưởng: con đường được học qua tấm gương</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Đoàn sinh học Bát Chánh Đạo qua cách Huynh trưởng nói, làm và giữ bình tĩnh nhiều hơn qua lời giảng. Mỗi buổi sinh hoạt, Huynh trưởng có thể chọn một chi phần, kể một câu chuyện ngắn hoặc nêu một tình huống gần gũi, rồi cùng các em tìm cách thực hành trong tuần.</p></div></div></div>", "en": "<p>Lay people live amid many ties and temptations, so they need the Noble Eightfold Path all the more, as long as they practice in a way that suits their circumstances:</p><ul>\n<li><p><strong>Wisdom group:</strong> learn together with teachers and fellow practitioners in order to firmly grasp the Four Noble Truths, cause and effect, and karma and its results; take refuge (quy y) in the Three Jewels and keep the precepts. A small Buddha altar at home helps remind us of our direction each day.</p></li>\n<li><p><strong>Ethical Conduct group:</strong> practice pausing to ask ourselves before speaking and acting: Is this right? Is my mind calm or agitated? If agitated, take a few deep breaths to let the emotions settle, then respond.</p></li>\n<li><p><strong>Concentration group:</strong> each day, set aside at least 15 minutes (morning or evening) to sit still and follow the breath in a quiet place.</p></li>\n</ul><div class=\"mini-acc\" data-mid=\"s5-1\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">5.1. Generosity (Bố thí): Practicing Letting Go in Everyday Life</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>For lay people, generosity (giving and sharing) is the most practical way to practice letting go. Although it is not Right Concentration, generosity helps the mind settle easily, in both the Southern tradition (Nam Tông) and the Northern tradition:</p><ul>\n<li><p><strong>Pāli suttas:</strong> when we recall sincere acts of giving, the mind is not dominated by greed, hatred, and delusion; the heart is joyful, the body is light, and it is easy to enter concentration.</p></li>\n<li><p><strong>Diamond Sutra (Kinh Kim Cang), Mahāyāna (Đại thừa):</strong> a Bodhisattva (Bồ-tát) gives without clinging to the idea of “I am the giver,” the “receiver,” or the “gift”—this is the very practice of letting go.</p></li>\n</ul><p>Each day, as we are able, we can practice material giving (tài thí), which means sharing material things and effort; the gift of the Dharma (pháp thí), sharing wholesome understanding; or the gift of fearlessness (vô úy thí), helping others feel less fear and anxiety.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s5-2\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">5.2. The Huynh trưởng: A Path Learned Through Example</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Đoàn sinh learn the Noble Eightfold Path more through how a Huynh trưởng speaks, acts, and stays calm than through lectures. At each activity session, the Huynh trưởng can choose one factor, tell a short story or present a familiar situation, and then work out with the Đoàn sinh how to practice it during the week.</p></div></div></div>"}, "summary": {"vi": "<ul><li>Người tại gia cần thực hành Bát Chánh Đạo hợp hoàn cảnh, theo ba nhóm Tuệ, Giới, Định.</li><li>Bố thí là cách tập buông xả thiết thực nhất, giúp tâm dễ lắng yên.</li><li>Có ba cách thí: tài thí, pháp thí và vô úy thí.</li><li>Đoàn sinh học Bát Chánh Đạo qua cách Huynh trưởng nói, làm và giữ bình tĩnh.</li></ul>", "en": "<ul><li>Lay people practice the Noble Eightfold Path to suit their circumstances, in three groups: Wisdom, Ethical Conduct, Concentration.</li><li>Generosity is the most practical way to practice letting go, and helps the mind settle.</li><li>There are three kinds of giving: material giving, the gift of the Dharma, and the gift of fearlessness.</li><li>Đoàn sinh learn the path through how a Huynh trưởng speaks, acts, and stays calm.</li></ul>"}}, {"id": "s6", "title": {"vi": "KẾT LUẬN", "en": "CONCLUSION"}, "html": {"vi": "<p>Bát Chánh Đạo không phải là lý thuyết xa vời mà là con đường đi được từng bước, ngay trong học tập, công việc, gia đình và sinh hoạt Đoàn. Tám chi phần nâng đỡ nhau: thấy đúng thì nghĩ đúng, nghĩ đúng thì nói và làm đúng, tâm vững thì hiểu biết sáng thêm. Giữa cuộc đời vô thường, người đi trên con đường ấy vẫn sống vững vàng trong nội tâm an lạc.</p>", "en": "<p>The Noble Eightfold Path is not a distant theory but a path that can be walked step by step, right in study, work, family, and Đoàn activities. The eight factors support one another: when we see rightly, we think rightly; when we think rightly, we speak and act rightly; when the mind is steady, understanding grows brighter. In a world of impermanence, those who walk this path still live steadily within a peaceful inner world.</p>"}}, {"id": "s7", "title": {"vi": "CÂU HỎI TƯ DUY PHẢN BIỆN", "en": "CRITICAL THINKING QUESTIONS"}, "html": {"vi": "<ol>\n<li><p>Hưởng thụ dục lạc và khổ hạnh ép xác được gọi là hai cực đoan. Trong đời sống người trẻ ở châu Âu hôm nay, hai cực đoan ấy hiện ra dưới hình thức nào? \"Trung đạo\" có phải là \"làm cái gì cũng vừa phải\" không, và vì sao?</p></li>\n<li><p>Trong môi trường công sở châu Âu vốn đề cao sự thẳng thắn và tự khẳng định (<em>assertiveness</em>), làm sao Huynh trưởng trẻ thực hành <em>Chánh ngữ</em> và <em>Chánh tư duy</em> khi cần phản biện đồng nghiệp, góp ý cấp trên hoặc thương lượng quyền lợi mà vẫn giữ thiện ý và không gây tổn thương?</p></li>\n</ol>", "en": "<ol>\n<li><p>Indulgence in sensual pleasure and self-mortification are called the two extremes. In the lives of young people in Europe today, what forms do these two extremes take? Is the “Middle Way” the same as “doing everything in moderation,” and why or why not?</p></li>\n<li><p>In European workplaces, which value directness and self-assertion (assertiveness), how can a young Huynh trưởng practice Right Speech and Right Thought when needing to challenge a colleague, give feedback to a superior, or negotiate for their own interests, while still keeping goodwill and not causing hurt?</p></li>\n</ol>"}}, {"id": "s8", "title": {"vi": "GỢI Ý THỰC HÀNH", "en": "SUGGESTIONS FOR PRACTICE"}, "html": {"vi": "<div class=\"mini-acc\" data-mid=\"s8-1\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">Rèn Chánh ngữ cá nhân</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Trong một tuần, mỗi tối ghi lại một câu mình đã nói trong ngày và kiểm tra theo ba tiêu chí: có thật, có hòa nhã, có ích không? Cuối tuần, chọn một thói quen cần điều chỉnh khi giao tiếp với đoàn sinh.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s8-2\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">Tập buông xả qua bố thí</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Mỗi tuần làm một việc bố thí thầm lặng (giúp đỡ, chia sẻ điều hay, hoặc nâng đỡ tinh thần ai đó) mà không cần ai biết. Quan sát tâm mình trước và sau khi làm xem sự bám giữ có nhẹ đi không.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s8-3\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">Hoạt động mẫu 15 phút cho Đoàn (Chủ đề</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Chánh ngữ trên không gian mạng): Chia đoàn sinh thành nhóm nhỏ, nêu 2 tình huống thực tế (tin đồn chưa kiểm chứng trong nhóm chat lớp, hoặc bình luận chê bai bạn bè trên mạng). Các nhóm có 7 phút thảo luận theo 3 câu hỏi lọc của Chánh ngữ (Có thật không? Có hòa nhã không? Có ích không?), sau đó 8 phút trình bày cách ứng xử và đúc kết một quy ước chung cho Đội/Chúng.</p></div></div></div>", "en": "<div class=\"mini-acc\" data-mid=\"s8-1\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">Training your own Right Speech</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>For one week, each evening write down one sentence you said that day and check it against three criteria: Is it true? Is it gentle? Is it helpful? At the end of the week, choose one habit to adjust when communicating with the Đoàn sinh.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s8-2\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">Practicing letting go through generosity</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p>Each week, do one quiet act of giving (helping, sharing something valuable, or lifting someone’s spirits) without anyone needing to know. Observe your mind before and after, and notice whether your clinging has lightened.</p></div></div></div><div class=\"mini-acc\" data-mid=\"s8-3\"><button class=\"mini-head\" onclick=\"toggleMini(this)\"><span class=\"mini-title\">A sample 15-minute activity for the Đoàn (Theme</span><svg class=\"mini-chev\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\"><path d=\"M6 9l6 6 6-6\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class=\"mini-body\"><div class=\"mini-body-inner\"><p><strong>Right Speech online):</strong> Divide the Đoàn sinh into small groups and give them two real-life situations (an unverified rumor in the class chat group, or a comment putting down a friend online). Each group has 7 minutes to discuss them using the three filter questions of Right Speech (Is it true? Is it gentle? Is it helpful?), then 8 minutes to present how they would respond and to distill a shared agreement for the Đội/Chúng.</p></div></div></div>"}}, {"id": "snguon", "title": {"vi": "Nguồn và tài liệu tham khảo", "en": "Sources and References"}, "html": {"vi": "<ul>\n<li><p>Kinh Chuyển Pháp Luân (<em>Dhammacakkappavattana Sutta</em>), Tương Ưng Bộ, SN 56.11.</p></li>\n<li><p>Tăng Chi Bộ: AN 5.177 (Buôn bán); AN 6.10 (Mahānāma).</p></li>\n<li><p>Kinh Pháp Cú (<em>Dhammapada</em>), kệ 100 và 273.</p></li>\n<li><p>Thích Nhất Hạnh, <em>Trái tim của Bụt</em>, bài 05 \"Đạo đế – Bát chánh đạo\", Làng Mai (langmai.org).</p></li>\n</ul>", "en": "<ul>\n<li><p>Dhammacakkappavattana Sutta—Sutta on Setting the Wheel of the Dharma in Motion, Connected Discourses (Tương Ưng Bộ), SN 56.11.</p></li>\n<li><p>Numerical Discourses (Tăng Chi Bộ): AN 5.177 (Trade; Buôn bán); AN 6.10 (Mahānāma).</p></li>\n<li><p>Dhammapada, verses 100 and 273.</p></li>\n<li><p>Thích Nhất Hạnh, Trái tim của Bụt (“The Heart of the Buddha”), lesson 05 “Đạo đế – Bát chánh đạo” (The Truth of the Path – The Noble Eightfold Path), Làng Mai (langmai.org).</p></li>\n</ul>"}, "noNum": true}], "footnotes": {"vi": {}, "en": {}}, "flashcards": [{"front": {"vi": "Bát Chánh Đạo (ariya aṭṭhaṅgika magga)", "en": "Noble Eightfold Path (ariya aṭṭhaṅgika magga)"}, "back": {"vi": "Con đường cao quý gồm tám chi phần: Chánh kiến, Chánh tư duy, Chánh ngữ, Chánh nghiệp, Chánh mạng, Chánh tinh tấn, Chánh niệm và Chánh định.", "en": "The noble path of eight factors: Right View, Right Thought, Right Speech, Right Action, Right Livelihood, Right Effort, Right Mindfulness, and Right Concentration."}}, {"front": {"vi": "Trung đạo (majjhimā paṭipadā)", "en": "Middle Way (majjhimā paṭipadā)"}, "back": {"vi": "Con đường tránh hai cực đoan: đắm say dục lạc và khổ hạnh ép xác. Đức Phật gọi tám chi phần ấy là Trung đạo.", "en": "The path that avoids two extremes: indulgence in sensual pleasure and self-mortification. The Buddha called these eight factors the Middle Way."}}, {"front": {"vi": "Cảm thọ (vedanā)", "en": "Feeling (vedanā)"}, "back": {"vi": "Cảm giác dễ chịu, khó chịu hay trung tính. Nhưng không phải cứ có cảm thọ là khổ.", "en": "A pleasant, unpleasant, or neutral sensation. But not every feeling is suffering."}}, {"front": {"vi": "Chấp thủ (upādāna)", "en": "Clinging (upādāna)"}, "back": {"vi": "Bám chặt vào cảm thọ: muốn giữ mãi điều dễ chịu, muốn đẩy ngay điều khó chịu. Khổ khởi lên khi ta chấp thủ.", "en": "Holding tightly to a feeling: wanting to keep what is pleasant forever and to push away what is unpleasant right away. Suffering arises when we cling."}}, {"front": {"vi": "Chánh kiến (sammā-diṭṭhi)", "en": "Right View (sammā-diṭṭhi)"}, "back": {"vi": "Hiểu rõ Tứ Diệu Đế: khổ, nguyên nhân của khổ, sự hết khổ và con đường hết khổ.", "en": "A clear understanding of the Four Noble Truths: suffering, the cause of suffering, the end of suffering, and the path to the end of suffering."}}, {"front": {"vi": "Chánh tư duy (sammā-saṅkappa)", "en": "Right Thought (sammā-saṅkappa)"}, "back": {"vi": "Gồm ba ý hướng: buông bớt ham muốn (ly dục), không giận ghét (vô sân) và không làm hại (bất hại).", "en": "Three intentions: letting go of desire, not harboring anger or hatred, and not causing harm."}}, {"front": {"vi": "Chánh ngữ (sammā-vācā)", "en": "Right Speech (sammā-vācā)"}, "back": {"vi": "Tránh bốn lối nói: Nói dối (Vọng ngữ), Nói lưỡi hai chiều (Lưỡng thiệt), Nói lời thô ác (Ác khẩu), Nói lời phù phiếm, không lợi ích (Ỷ ngữ). Mặt tích cực là nói lời chân thật, hòa nhã, có ích và biết lắng nghe.", "en": "Avoiding four kinds of speech: false speech, divisive speech, harsh speech, and idle chatter. Its positive side is to speak words that are truthful, gentle, and helpful, and to know how to listen."}}, {"front": {"vi": "Chánh nghiệp (sammā-kammanta)", "en": "Right Action (sammā-kammanta)"}, "back": {"vi": "Nghiệp là hành động có chủ ý. Chánh nghiệp là tránh sát sinh, trộm cắp và tà hạnh trong dục; mặt tích cực là bảo vệ sự sống, rộng lượng sẻ chia, chung thủy và trong sạch.", "en": "Karma is intentional action. Right Action means avoiding taking life, stealing, and sexual misconduct; its positive side is protecting life, sharing generously, fidelity, and purity."}}, {"front": {"vi": "Chánh mạng (sammā-ājīva)", "en": "Right Livelihood (sammā-ājīva)"}, "back": {"vi": "Không chọn nghề nghiệp gây hại và mưu sinh chân chính. Người tại gia không nên buôn bán năm thứ: vũ khí, con người, thịt, chất say và chất độc.", "en": "Not choosing a harmful occupation and earning one's living honestly. Lay people should not trade in five things: weapons, human beings, meat, intoxicants, and poisons."}}, {"front": {"vi": "Chánh tinh tấn (sammā-vāyāma)", "en": "Right Effort (sammā-vāyāma)"}, "back": {"vi": "Bốn điều thực hành siêng năng, đều đặn, không để đứt đoạn: ngăn ác chưa sanh, đoạn trừ ác đã sanh, phát sinh thiện chưa sanh, phát triển thiện đã sanh. Đây là năng lượng biến hiểu biết thành hành động thực tế.", "en": "Four practices carried out diligently and steadily, without interruption: preventing unwholesome states that have not yet arisen, eliminating unwholesome states that have already arisen, arousing the wholesome that has not yet arisen, developing the wholesome that has already arisen. This is the energy that turns understanding into practical action."}}, {"front": {"vi": "Chánh niệm (sammā-sati)", "en": "Right Mindfulness (sammā-sati)"}, "back": {"vi": "Nhìn rõ thân, cảm giác, tâm và những gì đang hiện ra trong tâm, với lòng siêng năng, biết rõ và không quên. Kinh ví chánh niệm như người gác cổng của thành trì.", "en": "Clearly observing the body, feelings, mind, and whatever is appearing in the mind, with diligence, clear awareness, and without forgetting. The suttas compare Right Mindfulness to the gatekeeper of a fortress."}}, {"front": {"vi": "Chánh định (sammā-samādhi)", "en": "Right Concentration (sammā-samādhi)"}, "back": {"vi": "Định là tâm lắng yên và chuyên chú vào một đối tượng. Hán tạng: chánh định là tâm an trụ, không tán loạn, vững chắc, lắng yên, chuyên nhất.", "en": "Concentration is a mind that is calm and focused on a single object. The Chinese canon: Right Concentration is a mind that dwells steadily, undistracted, firm, calm, and single-minded."}}, {"front": {"vi": "Tứ Niệm Xứ", "en": "Four Foundations of Mindfulness (Tứ Niệm Xứ)"}, "back": {"vi": "Thân, Thọ, Tâm, Pháp: bốn cách quán, là bước nhìn sâu hơn, để sửa bốn cái thấy lộn ngược.", "en": "Body, Feelings, Mind, and Mental Phenomena: four ways of contemplating, a step toward looking more deeply, in order to correct four inverted views."}}, {"front": {"vi": "Tam học", "en": "Threefold Training (Tam học)"}, "back": {"vi": "Thứ tự Giới – Định – Tuệ: giữ giới giúp thân khẩu điều hòa nên tâm dễ định; tâm định sáng suốt thì tuệ phát sinh. Đây là thứ tự của kết quả tu tập.", "en": "The order Ethical Conduct – Concentration – Wisdom: keeping the precepts brings body and speech into harmony so that the mind settles easily; when a settled mind is clear, wisdom arises. This is the order of the results of practice."}}, {"front": {"vi": "Bố thí", "en": "Generosity (Bố thí)"}, "back": {"vi": "Cho đi và sẻ chia; với người tại gia là cách tập buông xả thiết thực nhất. Gồm tài thí, pháp thí và vô úy thí.", "en": "Giving and sharing; for lay people, the most practical way to practice letting go. It includes material giving, the gift of the Dharma, and the gift of fearlessness."}}], "quiz": [{"q": {"vi": "Đức Phật gọi tám chi phần của Bát Chánh Đạo là gì?", "en": "What did the Buddha call the eight factors of the Noble Eightfold Path?"}, "options": {"vi": ["Tam học", "Trung đạo", "Tứ Diệu Đế", "Tứ Niệm Xứ"], "en": ["The Threefold Training", "The Middle Way", "The Four Noble Truths", "The Four Foundations of Mindfulness"]}, "correct": 1, "explain": {"vi": "Đáp án đúng: Trung đạo (mục 2.1 của tài liệu).", "en": "Correct answer: The Middle Way (section 2.1 of the document)."}, "level": "medium"}, {"q": {"vi": "Trung đạo tránh hai cực đoan nào?", "en": "Which two extremes does the Middle Way avoid?"}, "options": {"vi": ["Đắm say dục lạc và khổ hạnh ép xác", "Làm điều thiện và làm điều bất thiện", "Học lý thuyết và thực hành", "Sống tại gia và xuất gia"], "en": ["Indulgence in sensual pleasure and self-mortification", "Doing the wholesome and doing the unwholesome", "Studying theory and practicing", "Living as a lay person and as a renunciant"]}, "correct": 0, "explain": {"vi": "Đáp án đúng: Đắm say dục lạc và khổ hạnh ép xác (mục 2.2 của tài liệu).", "en": "Correct answer: Indulgence in sensual pleasure and self-mortification (section 2.2 of the document)."}, "level": "medium"}, {"q": {"vi": "Theo bài, khổ khởi lên khi nào?", "en": "According to the lesson, when does suffering arise?"}, "options": {"vi": ["Khi có bất kỳ cảm thọ nào", "Khi ta chấp thủ, bám chặt vào cảm thọ", "Khi thiếu của cải và địa vị", "Khi gặp hoàn cảnh xã hội khó khăn"], "en": ["Whenever there is any feeling", "When we cling, holding tightly to a feeling", "When we lack wealth and status", "When we meet difficult social circumstances"]}, "correct": 1, "explain": {"vi": "Đáp án đúng: Khi ta chấp thủ, bám chặt vào cảm thọ (mục 1 của tài liệu).", "en": "Correct answer: When we cling, holding tightly to a feeling (section 1 of the document)."}, "level": "medium"}, {"q": {"vi": "\"Chánh\" trong Bát Chánh Đạo nghĩa là gì?", "en": "What does \"Right\" mean in the Noble Eightfold Path?"}, "options": {"vi": ["Vừa phải, không làm điều gì quá mức", "Đúng với quy luật vô thường, duyên sanh, nghiệp báo", "Đúng theo ý kiến của số đông người", "Quan trọng nhất trong tám chi phần"], "en": ["Moderate, not doing anything to excess", "Correct in accord with the laws of impermanence, dependent origination, and karma and its results", "In line with the opinion of most people", "The most important of the eight factors"]}, "correct": 1, "explain": {"vi": "Đáp án đúng: Đúng với quy luật vô thường, duyên sanh, nghiệp báo (mục 2.3 của tài liệu).", "en": "Correct answer: Correct in accord with the laws of impermanence, dependent origination, and karma and its results (section 2.3 of the document)."}, "level": "medium"}, {"q": {"vi": "Chánh kiến là gì?", "en": "What is Right View?"}, "options": {"vi": ["Thuộc lòng toàn bộ giáo lý", "Tránh sát sinh, trộm cắp và tà hạnh trong dục", "Hiểu rõ Tứ Diệu Đế", "Nhìn rõ thân, cảm giác, tâm"], "en": ["Memorizing all the doctrine", "Avoiding taking life, stealing, and sexual misconduct", "A clear understanding of the Four Noble Truths", "Seeing clearly the body, feelings, and mind"]}, "correct": 2, "explain": {"vi": "Đáp án đúng: Hiểu rõ Tứ Diệu Đế (mục 3.1 của tài liệu).", "en": "Correct answer: A clear understanding of the Four Noble Truths (section 3.1 of the document)."}, "level": "medium"}, {"q": {"vi": "Chánh tư duy gồm ba ý hướng nào?", "en": "Which three intentions make up Right Thought?"}, "options": {"vi": ["Ly dục, vô sân, bất hại", "Ly dục, tinh tấn, bất hại", "Vô sân, chánh niệm, bất hại", "Ly dục, vô sân, thiền định"], "en": ["Letting go of desire, not harboring anger or hatred, not causing harm", "Letting go of desire, effort, not causing harm", "Not harboring anger or hatred, mindfulness, not causing harm", "Letting go of desire, not harboring anger or hatred, meditation"]}, "correct": 0, "explain": {"vi": "Đáp án đúng: Ly dục, vô sân, bất hại (mục 3.2 của tài liệu).", "en": "Correct answer: Letting go of desire, not harboring anger or hatred, not causing harm (section 3.2 of the document)."}, "level": "medium"}, {"q": {"vi": "Ba chi phần nào luôn đi kèm, hỗ trợ mọi chi phần khác?", "en": "Which three factors always go together and support all the other factors?"}, "options": {"vi": ["Chánh kiến, Chánh tinh tấn, Chánh niệm", "Chánh kiến, Chánh tư duy, Chánh định", "Chánh ngữ, Chánh nghiệp, Chánh mạng", "Chánh tư duy, Chánh niệm, Chánh định"], "en": ["Right View, Right Effort, Right Mindfulness", "Right View, Right Thought, Right Concentration", "Right Speech, Right Action, Right Livelihood", "Right Thought, Right Mindfulness, Right Concentration"]}, "correct": 0, "explain": {"vi": "Đáp án đúng: Chánh kiến, Chánh tinh tấn, Chánh niệm (mục 4 của tài liệu).", "en": "Correct answer: Right View, Right Effort, Right Mindfulness (section 4 of the document)."}, "level": "medium"}, {"q": {"vi": "Trong Tam học, thứ tự đúng là gì?", "en": "In the Threefold Training, what is the correct order?"}, "options": {"vi": ["Tuệ – Giới – Định", "Giới – Định – Tuệ", "Định – Giới – Tuệ", "Giới – Tuệ – Định"], "en": ["Wisdom – Ethical Conduct – Concentration", "Ethical Conduct – Concentration – Wisdom", "Concentration – Ethical Conduct – Wisdom", "Ethical Conduct – Wisdom – Concentration"]}, "correct": 1, "explain": {"vi": "Đáp án đúng: Giới – Định – Tuệ (mục 4 của tài liệu).", "en": "Correct answer: Ethical Conduct – Concentration – Wisdom (section 4 of the document)."}, "level": "medium"}, {"q": {"vi": "Vì sao Bát Chánh Đạo đặt Tuệ lên đầu?", "en": "Why does the Noble Eightfold Path put Wisdom first?"}, "options": {"vi": ["Vì Tuệ là kết quả cuối cùng, đến sau Giới và Định", "Vì Giới và Định chỉ là phần phụ, không quan trọng", "Vì đây là thứ tự của người bắt đầu lên đường", "Vì Tuệ chỉ dành riêng cho người đã xuất gia"], "en": ["Because Wisdom is the final result, coming after Ethical Conduct and Concentration", "Because Ethical Conduct and Concentration are only minor parts, not important", "Because it is the order for someone just setting out on the road", "Because Wisdom is only for those who have left home"]}, "correct": 2, "explain": {"vi": "Đáp án đúng: Vì đây là thứ tự của người bắt đầu lên đường (mục 4 của tài liệu).", "en": "Correct answer: Because it is the order for someone just setting out on the road (section 4 of the document)."}, "level": "medium"}, {"q": {"vi": "Với người tại gia, cách tập buông xả thiết thực nhất là gì?", "en": "For lay people, what is the most practical way to practice letting go?"}, "options": {"vi": ["Khổ hạnh ép xác", "Bố thí", "Học thuộc kinh", "Theo dõi hơi thở"], "en": ["Self-mortification", "Generosity", "Memorizing sutras", "Following the breath"]}, "correct": 1, "explain": {"vi": "Đáp án đúng: Bố thí (mục 5.1 của tài liệu).", "en": "Correct answer: Generosity (section 5.1 of the document)."}, "level": "medium"}], "exercises": [{"id": "K1", "type": "sort", "title": {"vi": "Xếp tám chi phần vào ba nhóm", "en": "Sort the eight factors into three groups"}, "buckets": [{"vi": "Tuệ", "en": "Wisdom"}, {"vi": "Giới", "en": "Ethical Conduct"}, {"vi": "Định", "en": "Concentration"}], "items": [{"t": {"vi": "Chánh kiến", "en": "Right View"}, "b": 0}, {"t": {"vi": "Chánh tư duy", "en": "Right Thought"}, "b": 0}, {"t": {"vi": "Chánh ngữ", "en": "Right Speech"}, "b": 1}, {"t": {"vi": "Chánh nghiệp", "en": "Right Action"}, "b": 1}, {"t": {"vi": "Chánh mạng", "en": "Right Livelihood"}, "b": 1}, {"t": {"vi": "Chánh tinh tấn", "en": "Right Effort"}, "b": 2}, {"t": {"vi": "Chánh niệm", "en": "Right Mindfulness"}, "b": 2}, {"t": {"vi": "Chánh định", "en": "Right Concentration"}, "b": 2}], "src": "4"}, {"id": "K2", "type": "sort", "title": {"vi": "Hai cực đoan: đắm say dục lạc hay khổ hạnh ép xác?", "en": "Two extremes: indulgence in sensual pleasure or self-mortification?"}, "buckets": [{"vi": "Đắm say dục lạc", "en": "Indulgence in sensual pleasure"}, {"vi": "Khổ hạnh ép xác", "en": "Self-mortification"}], "items": [{"t": {"vi": "chiều theo mọi ham muốn", "en": "giving in to every desire"}, "b": 0}, {"t": {"vi": "chạy theo mua sắm, giải trí, lượt thích trên mạng xã hội", "en": "chasing after shopping, entertainment, and likes on social media"}, "b": 0}, {"t": {"vi": "đời sống nhung lụa của một vị thái tử", "en": "the luxurious life of a prince"}, "b": 0}, {"t": {"vi": "hành hạ thân mình", "en": "tormenting our own bodies"}, "b": 1}, {"t": {"vi": "ép mình học, làm, tập luyện đến kiệt sức (burnout) và tự dằn vặt quá mức", "en": "pushing ourselves to study, work, or train until exhaustion (burnout) and reproaching ourselves excessively"}, "b": 1}, {"t": {"vi": "sáu năm khổ hạnh rừng già của Thái Tử Tất Đạt Đa khi xuất gia", "en": "six years of asceticism in the wild forest of Prince Siddhattha (Thái Tử Tất Đạt Đa) after leaving home"}, "b": 1}], "src": "2.2"}, {"id": "K3", "type": "sort", "title": {"vi": "Bốn điều của Chánh tinh tấn", "en": "The four practices of Right Effort"}, "buckets": [{"vi": "Ngăn ác chưa sanh", "en": "Preventing unwholesome states that have not yet arisen"}, {"vi": "Đoạn trừ ác đã sanh", "en": "Eliminating unwholesome states that have already arisen"}, {"vi": "Phát sinh thiện chưa sanh", "en": "Arousing the wholesome that has not yet arisen"}, {"vi": "Phát triển thiện đã sanh", "en": "Developing the wholesome that has already arisen"}], "items": [{"t": {"vi": "Tinh tấn giữ tâm tỉnh táo, dùng trí tuệ soi xét nhân quả để ngăn chặn không cho các ý niệm, thói quen hoặc hành vi bất thiện/ác pháp chưa xuất hiện được nảy sinh.", "en": "Effort keeps the mind alert and uses wisdom to examine cause and effect. In this way, unwholesome thoughts, habits, or behaviors (ác pháp) that have not yet appeared are prevented from arising."}, "b": 0}, {"t": {"vi": "Tinh tấn dùng sự sám hối, ý chí và tư duy đúng đắn để chấm dứt, tiêu trừ những điều ác, phiền não hoặc thói hư tật xấu đã lỡ phát sinh trong thân, khẩu, ý.", "en": "Effort uses repentance (sám hối), willpower, and right thinking to end and remove the unwholesome states, afflictions (phiền não), or bad habits that have already arisen in body, speech, and mind (thân, khẩu, ý)."}, "b": 1}, {"t": {"vi": "Tinh tấn thúc đẩy, hành động và tạo điều kiện để các phẩm chất tốt đẹp, lòng từ bi, trí tuệ hoặc việc thiện chưa có được khởi sinh.", "en": "Effort means encouraging, acting, and creating the conditions for fine qualities, compassion, wisdom, or wholesome deeds that do not yet exist to arise."}, "b": 2}, {"t": {"vi": "Tinh tấn nuôi dưỡng, gìn giữ và mở rộng các việc thiện, công đức hoặc năng lực giác ngộ đã có ngày càng lớn mạnh thêm.", "en": "Effort nurtures, protects, and expands the wholesome deeds, merit (công đức), or capacity for awakening that are already present, so that they grow ever stronger."}, "b": 3}], "src": "3.6"}, {"id": "G1", "type": "match", "title": {"vi": "Ghép chi phần với định nghĩa", "en": "Match each factor with its definition"}, "head": {"vi": "Chi phần ↔ định nghĩa", "en": "Factor ↔ definition"}, "pairs": [{"l": {"vi": "Chánh kiến", "en": "Right View"}, "r": {"vi": "hiểu rõ Tứ Diệu Đế: khổ, nguyên nhân của khổ, sự hết khổ và con đường hết khổ", "en": "a clear understanding of the Four Noble Truths: suffering, the cause of suffering, the end of suffering, and the path to the end of suffering"}}, {"l": {"vi": "Chánh tư duy", "en": "Right Thought"}, "r": {"vi": "ba ý hướng: buông bớt ham muốn (ly dục), không giận ghét (vô sân) và không làm hại (bất hại)", "en": "three intentions: letting go of desire (ly dục), not harboring anger or hatred (vô sân), and not causing harm (bất hại)"}}, {"l": {"vi": "Chánh ngữ", "en": "Right Speech"}, "r": {"vi": "tránh bốn lối nói", "en": "avoiding four kinds of speech"}}, {"l": {"vi": "Chánh nghiệp", "en": "Right Action"}, "r": {"vi": "tránh sát sinh, trộm cắp và tà hạnh trong dục", "en": "avoiding taking life, stealing, and sexual misconduct"}}, {"l": {"vi": "Chánh mạng", "en": "Right Livelihood"}, "r": {"vi": "không chọn nghề nghiệp gây hại và mưu sinh chân chính", "en": "not choosing a harmful occupation and earning one's living honestly"}}, {"l": {"vi": "Chánh niệm", "en": "Right Mindfulness"}, "r": {"vi": "an trú trong bốn niệm xứ: Thân, Thọ, Tâm, Pháp", "en": "dwelling in the Four Foundations of Mindfulness (Tứ Niệm Xứ): Body (thân), Feelings (thọ), Mind (tâm), and Mental Phenomena (pháp)"}}, {"l": {"vi": "Chánh định", "en": "Right Concentration"}, "r": {"vi": "tâm an trụ, không tán loạn, vững chắc, lắng yên, chuyên nhất", "en": "a mind that dwells steadily, undistracted, firm, calm, and single-minded"}}], "src": "3"}, {"id": "G2", "type": "match", "title": {"vi": "Ghép bốn lối nói sai với mô tả", "en": "Match the four wrong kinds of speech with their descriptions"}, "head": {"vi": "Lối nói ↔ mô tả", "en": "Kind of speech ↔ description"}, "pairs": [{"l": {"vi": "Vọng ngữ", "en": "False speech"}, "r": {"vi": "nói sai sự thật để lừa dối, che lỗi hay hại người", "en": "saying what is untrue in order to deceive, to hide one's faults, or to harm others"}}, {"l": {"vi": "Lưỡng thiệt", "en": "Divisive speech"}, "r": {"vi": "nói xấu bên này với bên kia để gây chia rẽ", "en": "speaking ill of one side to the other in order to create division"}}, {"l": {"vi": "Ác khẩu", "en": "Harsh speech"}, "r": {"vi": "lời cộc cằn, cay nghiệt lúc giận, dễ biến bạn thành thù", "en": "rude, bitter words spoken in anger, which easily turn friends into enemies"}}, {"l": {"vi": "Ỷ ngữ", "en": "Idle chatter"}, "r": {"vi": "lời vô ích, nịnh hót, chuyện phiếm làm tâm xao động", "en": "pointless words, flattery, and idle talk that stir up the mind"}}], "src": "3.3"}, {"id": "G3", "type": "match", "title": {"vi": "Ghép chi phần với ví dụ của Huynh trưởng", "en": "Match each factor with the Huynh trưởng example"}, "head": {"vi": "Chi phần ↔ ví dụ", "en": "Factor ↔ example"}, "pairs": [{"l": {"vi": "Chánh kiến", "en": "Right View"}, "r": {"vi": "không vội quy lỗi mà giúp các em thấy nguyên nhân sâu hơn phía sau", "en": "does not rush to assign blame but helps them see the deeper causes behind it"}}, {"l": {"vi": "Chánh tư duy", "en": "Right Thought"}, "r": {"vi": "nhận diện cơn bực ấy, chuyển sang tìm giải pháp chung cho đơn vị thay vì trách móc", "en": "recognize that irritation and turn toward finding a solution for the whole unit instead of blaming"}}, {"l": {"vi": "Chánh ngữ", "en": "Right Speech"}, "r": {"vi": "trên nhóm chat Đoàn, không chia sẻ tin chưa kiểm chứng", "en": "in the Đoàn chat group, not sharing unverified information"}}, {"l": {"vi": "Chánh nghiệp", "en": "Right Action"}, "r": {"vi": "phân loại rác, trả lại đất trại sạch hơn lúc đến", "en": "sorts the waste, leaves the campsite cleaner than it was found"}}, {"l": {"vi": "Chánh mạng", "en": "Right Livelihood"}, "r": {"vi": "không tạo ứng dụng cố ý gây nghiện, không quảng cáo sai sự thật", "en": "not creating apps deliberately designed to be addictive, not advertising falsely"}}, {"l": {"vi": "Chánh tinh tấn", "en": "Right Effort"}, "r": {"vi": "chủ động làm mới giáo án để bài học sinh động hơn", "en": "takes the initiative to refresh the lesson plan so the lesson is livelier"}}], "src": "3"}, {"id": "G4", "type": "match", "title": {"vi": "Ghép khái niệm với cách hiểu đúng", "en": "Match each concept with its correct understanding"}, "head": {"vi": "Khái niệm ↔ cách hiểu đúng", "en": "Concept ↔ correct understanding"}, "src": "3.7", "pairs": [{"l": {"vi": "Quán thân bất tịnh", "en": "Contemplating the unattractiveness of the body"}, "r": {"vi": "giúp bớt đắm say thân xác, chứ không ghét bỏ thân mình", "en": "helps us become less infatuated with the body, not despise or reject our own body"}}, {"l": {"vi": "Quán thọ là khổ", "en": "Contemplating feelings as suffering"}, "r": {"vi": "để thấy cảm giác nào cũng mong manh, bất toàn nếu ta bám víu", "en": "we see how fragile and imperfect every feeling is when we cling to it"}}, {"l": {"vi": "Chánh niệm trong Bát Chánh Đạo", "en": "Right Mindfulness in the Noble Eightfold Path"}, "r": {"vi": "luôn đi cùng thấy đúng và cố gắng đúng", "en": "always goes together with seeing rightly and striving rightly"}}, {"l": {"vi": "Tứ Niệm Xứ", "en": "Four Foundations of Mindfulness"}, "r": {"vi": "để sửa bốn cái thấy lộn ngược: cho thân là sạch, cảm giác là vui lâu dài, tâm là không đổi, và có một cái tôi riêng", "en": "in order to correct four inverted views: taking the body to be clean, feelings to be lastingly pleasant, the mind to be unchanging, and believing there is a separate self"}}]}]}</script>
+<script>
+const DATA = JSON.parse(document.getElementById('artifact-data').textContent);
+const ACCENTS = ['sage','lotus','saffron','sky','sage','lotus','saffron'];
+
+const STR = {
+  vi: {
+    read:'Đọc', flash:'Flashcard', quiz:'Trắc nghiệm',
+    heroKicker:'GĐPT · Tài liệu tu học',
+    continueReadPrefix:'Đã đọc', continueReadBtn:'Tiếp tục: Flashcard',
+    startFlash:'Bắt đầu Flashcard',
+    flashBackHint:'Chạm để lật lại', flashFrontHint:'Chạm để xem giải nghĩa',
+    flashOf:'Thẻ', flashContinue:'Tiếp tục: Trắc nghiệm',
+    quizOf:'Câu', quizNext:'Câu tiếp theo', quizSubmit:'Nộp bài',
+    quizStart:'Bắt đầu trắc nghiệm',
+    resultsTitle:'Kết quả của anh/chị', resultsScoreOf:'trên',
+    congrats:'Chúc mừng anh chị đã hoàn thành kiến thức cơ bản trước khi bắt đầu buổi học!',
+    reviewTitle:'Xem lại đáp án', backToStart:'Về đầu tài liệu',
+    fnTag:'Ghi chú',
+    footnoteHeading:'Chú thích',
+    stepsTitle:'Quy trình 3 bước',
+    step1:'Hoàn thành đọc tài liệu', step2:'Hoàn thành Flashcard', step3:'Hoàn thành Trắc nghiệm',
+    summaryShow:'Xem tóm tắt', summaryHide:'Ẩn tóm tắt', summaryTag:'Tóm tắt nhanh · không thay thế nguyên văn',
+    summaryReadFull:'Đọc toàn văn', collapse:'Thu gọn',
+    lvPickTitle:'Chọn mức độ trắc nghiệm', lvPickSub:'Mỗi lần làm, thứ tự câu hỏi và các đáp án được xáo trộn ngẫu nhiên.',
+    lvMedium:'Mức 1 · Trung bình', lvAdvanced:'Mức 2 · Nâng cao',
+    lvMediumDesc:'Kiểm tra kiến thức cốt lõi sau khi đọc.', lvAdvancedDesc:'Vận dụng, phân tích và so sánh các khái niệm.',
+    lvQuestions:'câu', lvLocked:'Hoàn thành Mức 1 để mở khóa', lvDone:'Đã hoàn thành',
+    lvStart:'Bắt đầu', lvRetake:'Làm lại mức này (xáo trộn)', lvOther:'Chọn mức khác', lvTryAdv:'Thử thách Mức 2 · Nâng cao',
+    lvShuffled:'Thứ tự câu hỏi & đáp án đã được xáo trộn',
+    tryPractice:'Thử thách: bài tập kéo thả và ghép đôi', practiceTitle:'Bài tập kéo thả và ghép đôi',
+    practiceSub:'Phần thử thách sau trắc nghiệm. Chạm một chữ cái rồi chạm ô đích, hoặc dùng chuột kéo thả. Rê chuột hoặc chạm chữ cái để đọc nội dung. Làm sai không bị trừ điểm.', practiceViewHint:'Rê chuột vào (hoặc chạm) một chữ cái để đọc nội dung của mục đó.',
+    practicePool:'Các mục cần xếp', practiceDone:'Hoàn thành bài này', practiceAgain:'Làm lại (xáo trộn)', practiceNext:'Bài tiếp theo',
+    practiceMiss:'Số lần chọn chưa đúng', practiceBack:'Về kết quả trắc nghiệm', practiceAll:'Chúc mừng anh/chị đã hoàn thành cả bảy bài tập!',
+    practiceSlot:'Chạm để đặt vào đây', practiceSelected:'Đã chọn. Giờ chạm vào ô đích.', practiceSelectedB:'Đã chọn ô. Giờ chạm vào mục cần xếp.',
+    levelName_medium:'Trung bình', levelName_advanced:'Nâng cao',
+  },
+  en: {
+    read:'Read', flash:'Flashcards', quiz:'Quiz',
+    heroKicker:'GĐPT · Study Document',
+    continueReadPrefix:'Read', continueReadBtn:'Continue: Flashcards',
+    startFlash:'Start Flashcards',
+    flashBackHint:'Tap to flip back', flashFrontHint:'Tap to see the meaning',
+    flashOf:'Card', flashContinue:'Continue: Quiz',
+    quizOf:'Question', quizNext:'Next question', quizSubmit:'Submit',
+    quizStart:'Start Quiz',
+    resultsTitle:'Your Results', resultsScoreOf:'out of',
+    congrats:"Congratulations — you've completed the core knowledge before the session begins!",
+    reviewTitle:'Review Answers', backToStart:'Back to top',
+    fnTag:'Note',
+    footnoteHeading:'Footnote',
+    stepsTitle:'3-Step Process',
+    step1:'Finish Reading', step2:'Finish Flashcards', step3:'Finish Quiz',
+    summaryShow:'View summary', summaryHide:'Hide summary', summaryTag:'Quick summary · does not replace the full text',
+    summaryReadFull:'Read full text', collapse:'Collapse',
+    lvPickTitle:'Choose your quiz level', lvPickSub:'Each attempt shuffles the order of the questions and the answer options.',
+    lvMedium:'Level 1 · Intermediate', lvAdvanced:'Level 2 · Advanced',
+    lvMediumDesc:'Checks the core knowledge after reading.', lvAdvancedDesc:'Application, analysis and comparison of concepts.',
+    lvQuestions:'questions', lvLocked:'Complete Level 1 to unlock', lvDone:'Completed',
+    lvStart:'Start', lvRetake:'Retake this level (shuffled)', lvOther:'Choose another level', lvTryAdv:'Take the Level 2 · Advanced challenge',
+    lvShuffled:'Questions and answer options have been shuffled',
+    tryPractice:'Challenge: drag-and-drop and matching exercises', practiceTitle:'Drag-and-drop and matching exercises',
+    practiceSub:'A challenge after the quiz. Tap a letter, then tap its target, or drag and drop with a mouse. Hover over or tap a letter to read its content. Wrong tries cost nothing.', practiceViewHint:'Hover over (or tap) a letter to read what it says.',
+    practicePool:'Items to place', practiceDone:'This exercise is complete', practiceAgain:'Try again (shuffled)', practiceNext:'Next exercise',
+    practiceMiss:'Tries that were not correct', practiceBack:'Back to quiz results', practiceAll:'Congratulations, you have completed all seven exercises!',
+    practiceSlot:'Tap to place here', practiceSelected:'Selected. Now tap the target.', practiceSelectedB:'Target selected. Now tap the item to place.',
+    levelName_medium:'Intermediate', levelName_advanced:'Advanced',
+  }
+};
+
+let state = {
+  lang:'vi',
+  stage:'read', // read | flash | quiz | results
+  readSet: new Set(),
+  miniOpen: new Set(),
+  flashIndex:0,
+  flashFlipped:false,
+  flashSeen:new Set(),
+  summaryOpen: new Set(),
+  quizLevel:null,      // 'medium' | 'advanced' | null (picker)
+  quizSession:null,    // [{qi, perm}] shuffled order of this attempt
+  quizIndex:0,
+  quizAnswers:{},      // session position -> DISPLAYED option index
+  quizSubmitted:false,
+  levelDone:{},        // {medium:true, advanced:true}
+  pIndex:0, pDone:{}, pSess:{}, pCelebrated:false,
+};
+
+function t(key){ return STR[state.lang][key]; }
+try{ document.title = DATA.meta.title.vi || DATA.meta.title.en || document.title; }catch(e){}
+
+function setLang(l){
+  state.lang = l;
+  document.getElementById('btnLangVi').classList.toggle('active', l==='vi');
+  document.getElementById('btnLangEn').classList.toggle('active', l==='en');
+  document.documentElement.lang = l;
+  render();
+}
+
+/* ---------------- HEADER / PROGRESS ---------------- */
+function renderHeader(){
+  const notRead = state.stage!=='read';
+  document.getElementById('topBackBtn').classList.toggle('show', notRead);
+  document.getElementById('topBackLabel').textContent = state.lang==='vi' ? 'Đọc tài liệu' : 'Read document';
+  document.querySelectorAll('[data-i18n-label]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-label');
+    el.textContent = t(k);
+  });
+  const total = DATA.sections.length;
+  const readPct = Math.round((state.readSet.size/total)*100);
+  document.getElementById('pbRead').style.width = readPct+'%';
+  const flashPct = Math.round((state.flashSeen.size/DATA.flashcards.length)*100);
+  document.getElementById('pbFlash').style.width = (state.stage==='read'?0:flashPct)+'%';
+  const answered = Object.keys(state.quizAnswers).length;
+  const sessLen = state.quizSession ? state.quizSession.length : 0;
+  const quizPct = (state.quizSubmitted || state.stage==='practice') ? 100 : (sessLen ? Math.round((answered/sessLen)*100) : 0);
+  document.getElementById('pbQuiz').style.width = ((state.stage==='read'||state.stage==='flash')?0:quizPct)+'%';
+
+  document.querySelectorAll('.progress-step').forEach(el=>{
+    const s = el.getAttribute('data-stage');
+    el.classList.toggle('current', s===state.stage || ((state.stage==='results'||state.stage==='practice') && s==='quiz'));
+  });
+}
+
+/* ---------------- FOOTNOTE MODAL ---------------- */
+function openFn(n){
+  document.getElementById('fnTag').textContent = t('fnTag')+' '+n;
+  document.getElementById('fnBody').textContent = DATA.footnotes[state.lang][n];
+  document.getElementById('fnModal').classList.add('show');
+}
+function closeFn(e){
+  document.getElementById('fnModal').classList.remove('show');
+}
+document.addEventListener('click', function(e){
+  const btn = e.target.closest('.fn-ref');
+  if(btn){ openFn(btn.getAttribute('data-fn')); }
+});
+
+/* ---------------- STAGE: READ ---------------- */
+function renderRead(){
+  const root = document.getElementById('stageRead');
+  const lang = state.lang;
+  let html = `
+    <div class="hero">
+      <div style="font-size:12px;font-weight:700;letter-spacing:.03em;color:var(--sage-ink);text-transform:uppercase;margin-bottom:6px;">${(DATA.meta.kicker && DATA.meta.kicker[lang]) || t('heroKicker')}</div>
+      <h1>${DATA.meta.title[lang]}</h1>
+      <div class="subtitle">${DATA.meta.subtitle[lang]}</div>
+    </div>
+    <div class="steps-guide">
+      <div class="steps-guide-title">${t('stepsTitle')}</div>
+      <div class="step-chip s1"><span class="step-num">1</span>${t('step1')}</div>
+      <span class="step-arrow">→</span>
+      <div class="step-chip s2"><span class="step-num">2</span>${t('step2')}</div>
+      <span class="step-arrow">→</span>
+      <div class="step-chip s3"><span class="step-num">3</span>${t('step3')}</div>
+    </div>
+  `;
+  let numCounter = 0;
+  DATA.sections.forEach((sec, i)=>{
+    const accent = ACCENTS[i % ACCENTS.length];
+    const secNum = sec.noNum ? '•' : ++numCounter;
+    const isOpen = sec._open;
+    const isRead = state.readSet.has(sec.id);
+    const hasSum = !!(sec.summary && sec.summary[lang]);
+    const sumOpen = hasSum && state.summaryOpen.has(sec.id);
+    const summaryHtml = hasSum ? `
+        <div class="summary-bar"><button class="summary-btn ${sumOpen?'on':''}" onclick="toggleSummary('${sec.id}')" aria-expanded="${sumOpen}">
+          <span aria-hidden="true">💡</span>${sumOpen?t('summaryHide'):t('summaryShow')}
+          <svg class="sb-chev" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button></div>
+        ${sumOpen?`<div class="summary-panel"><span class="sp-tag">${t('summaryTag')}</span>${sec.summary[lang]}
+          <div class="summary-actions">
+            ${isOpen?'':`<button onclick="openFull('${sec.id}')">${t('summaryReadFull')}</button>`}
+            <button onclick="toggleSummary('${sec.id}')">${t('summaryHide')}</button>
+          </div></div>`:''}` : '';
+    html += `
+      <div class="section-card ${isOpen?'open':''}" style="--accent:var(--${accent});--accent-bg:var(--${accent}-bg);--accent-ink:var(--${accent}-ink);">
+        <button class="section-head" onclick="toggleSection('${sec.id}')">
+          <span class="num ${isRead?'check':''}">${secNum}</span>
+          <span class="htitle">${sec.title[lang]}</span>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        ${summaryHtml}
+        <div class="section-body">
+          <div class="section-body-inner">${sec.html[lang]}${isOpen ? `<button class="collapse-btn" onclick="toggleSection('${sec.id}')"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>${t('collapse')}</button>` : ''}</div>
+        </div>
+      </div>
+    `;
+  });
+  root.innerHTML = html;
+
+  // inject timeline into its placeholder (Part 2)
+  const tlHost = root.querySelector('#__TIMELINE__');
+  if(tlHost){ tlHost.outerHTML = renderTimelineHtml(lang); }
+
+  // apply persisted mini-accordion open states
+  root.querySelectorAll('.mini-acc').forEach(el=>{
+    if(state.miniOpen.has(el.getAttribute('data-mid'))) el.classList.add('open');
+  });
+}
+function toggleSection(id){
+  const sec = DATA.sections.find(s=>s.id===id);
+  sec._open = !sec._open;
+  if(sec._open){ state.readSet.add(id); }
+  renderRead();
+  renderContinueBar();
+  renderHeader();
+}
+function toggleSummary(id){
+  if(state.summaryOpen.has(id)) state.summaryOpen.delete(id); else state.summaryOpen.add(id);
+  renderRead();
+}
+function openFull(id){
+  const sec = DATA.sections.find(s=>s.id===id);
+  sec._open = true; state.readSet.add(id);
+  state.summaryOpen.delete(id);
+  renderRead(); renderContinueBar(); renderHeader();
+}
+function toggleMini(btn){
+  const wrap = btn.closest('.mini-acc');
+  const mid = wrap.getAttribute('data-mid');
+  if(state.miniOpen.has(mid)) state.miniOpen.delete(mid); else state.miniOpen.add(mid);
+  renderRead();
+}
+
+/* ---------------- TIMELINE ---------------- */
+function renderTimelineHtml(lang){
+  const nodes = DATA.timeline.map(pt=>`
+    <button class="timeline-node" onclick="openThinker('${pt.anchor}')">
+      <span class="tl-line"></span>
+      <span class="tl-dot"></span>
+      <span class="tl-year">${pt.year}</span>
+      <span class="tl-name">${pt.name}</span>
+      <span class="tl-idea">${pt.idea[lang]}</span>
+    </button>
+  `).join('');
+  const title = (DATA.meta.timelineTitle && DATA.meta.timelineTitle[lang]) || (lang==='vi' ? 'Dòng thời gian' : 'Timeline');
+  return `<div class="timeline-wrap"><div class="timeline-title">${title}</div><div class="timeline-track">${nodes}</div></div>`;
+}
+function openThinker(anchor){
+  const needle = 'id="'+anchor+'"';
+  const sec = DATA.sections.find(s=>((s.html.vi||'')+(s.html.en||'')).includes(needle)) || DATA.sections.find(s=>s.id==='part2') || DATA.sections[0];
+  sec._open = true;
+  state.readSet.add(sec.id);
+  renderRead();
+  renderHeader();
+  renderContinueBar();
+  requestAnimationFrame(()=>{
+    setTimeout(()=>{
+      const el = document.getElementById(anchor);
+      if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+    }, 60);
+  });
+}
+function goToRead(){
+  state.stage = 'read';
+  renderAll();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+/* ---------------- STAGE: FLASHCARDS ---------------- */
+function renderFlash(){
+  const root = document.getElementById('stageFlash');
+  const lang = state.lang;
+  const cards = DATA.flashcards;
+  const i = state.flashIndex;
+  const card = cards[i];
+  const accent = ACCENTS[i % ACCENTS.length];
+  state.flashSeen.add(i);
+  const dots = cards.map((c,idx)=>`<span class="flash-dot ${state.flashSeen.has(idx)?'seen':''} ${idx===i?'current':''}"></span>`).join('');
+  root.innerHTML = `
+    <div class="flash-wrap">
+      <div class="flash-counter">${t('flashOf')} ${i+1} / ${cards.length}</div>
+      <div class="flash-scene">
+        <div class="flash-card ${state.flashFlipped?'flipped':''}" id="flashCardEl" onclick="flipCard()" style="--accent:var(--${accent});--accent-bg:var(--${accent}-bg);--accent-ink:var(--${accent}-ink);">
+          <div class="flash-face front">
+            <div class="flash-face-content">
+              <div class="kicker">${lang==='vi'?'Thuật ngữ':'Term'}</div>
+              <div class="term">${card.front[lang]}</div>
+              <div class="tap-hint">${t('flashFrontHint')}</div>
+            </div>
+          </div>
+          <div class="flash-face back">
+            <div class="flash-face-content">
+              <div class="kicker">${lang==='vi'?'Giải nghĩa':'Meaning'}</div>
+              <div class="term-repeat">${card.front[lang]}</div>
+              <div class="def">${card.back[lang]}</div>
+              <div class="tap-hint">${t('flashBackHint')}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flash-nav">
+        <button class="iconbtn" onclick="flashPrev()" ${i===0?'disabled':''} aria-label="Previous">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="iconbtn" onclick="flashNext()" ${i===cards.length-1?'disabled':''} aria-label="Next">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="flash-dot-row">${dots}</div>
+    </div>
+  `;
+  renderHeader();
+  renderContinueBar();
+}
+function flipCard(){
+  state.flashFlipped = !state.flashFlipped;
+  renderFlash();
+  const el = document.getElementById('flashCardEl');
+  if(el){
+    const cls = state.flashFlipped ? 'flip-to-back' : 'flip-to-front';
+    el.classList.add(cls);
+    el.addEventListener('animationend', function handler(){
+      el.classList.remove('flip-to-back','flip-to-front');
+      el.removeEventListener('animationend', handler);
+    });
+  }
+}
+function flashPrev(){ if(state.flashIndex>0){ state.flashIndex--; state.flashFlipped=false; renderFlash(); } }
+function flashNext(){ if(state.flashIndex<DATA.flashcards.length-1){ state.flashIndex++; state.flashFlipped=false; renderFlash(); } }
+
+/* ---------------- STAGE: QUIZ (v2: 2 levels + shuffle) ---------------- */
+function shuffle(arr){
+  const a = arr.slice();
+  for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+  return a;
+}
+function levelOf(q){ return q.level==='advanced' ? 'advanced' : 'medium'; }
+function questionsOfLevel(level){
+  const out=[]; DATA.quiz.forEach((q,i)=>{ if(levelOf(q)===level) out.push(i); }); return out;
+}
+function levelsAvailable(){ return ['medium','advanced'].filter(l=>questionsOfLevel(l).length>0); }
+function isLevelLocked(level){
+  if(level!=='advanced') return false;
+  if(DATA.meta.gateAdvanced===false) return false;
+  return questionsOfLevel('medium').length>0 && !state.levelDone.medium;
+}
+/* Option order is a permutation of INDICES, so it is language-toggle safe:
+   VI and EN option arrays must have the same order (same index = same option). */
+function makePerm(q){
+  const n = (q.options.vi || q.options.en).length;
+  const id = Array.from({length:n}, (_,i)=>i);
+  return q.lockOptions ? id : shuffle(id);
+}
+function initQuizSession(level){
+  state.quizLevel = level;
+  state.quizSession = shuffle(questionsOfLevel(level)).map(qi=>({qi, perm:makePerm(DATA.quiz[qi])}));
+  state.quizAnswers = {};
+  state.quizIndex = 0;
+  state.quizSubmitted = false;
+}
+function startQuiz(level){
+  if(isLevelLocked(level)) return;
+  initQuizSession(level);
+  state.stage = 'quiz';
+  renderAll();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function pickAnotherLevel(){
+  state.quizLevel = null; state.quizSession = null; state.quizAnswers = {}; state.quizIndex = 0; state.quizSubmitted = false;
+  state.stage = 'quiz';
+  renderAll();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function renderQuizPicker(){
+  const root = document.getElementById('stageQuiz');
+  const lang = state.lang;
+  const cards = levelsAvailable().map(l=>{
+    const n = questionsOfLevel(l).length;
+    const locked = isLevelLocked(l);
+    const done = !!state.levelDone[l];
+    const nameKey = l==='medium' ? 'lvMedium' : 'lvAdvanced';
+    const descKey = l==='medium' ? 'lvMediumDesc' : 'lvAdvancedDesc';
+    return `<button class="level-card lvl-${l}" ${locked?'disabled':''} onclick="startQuiz('${l}')">
+      <div class="lv-name">${locked?'🔒':(done?'✅':(l==='medium'?'🌱':'🔥'))} ${t(nameKey)}</div>
+      <div class="lv-meta">${n} ${t('lvQuestions')}${done?' · '+t('lvDone'):''}${locked?' · '+t('lvLocked'):''}</div>
+      <div class="lv-desc">${t(descKey)}</div>
+    </button>`;
+  }).join('');
+  root.innerHTML = `
+    <div class="level-intro">${t('lvPickTitle')}</div>
+    <div class="level-sub">${t('lvPickSub')}</div>
+    ${cards}
+  `;
+  renderHeader();
+  renderContinueBar();
+}
+function renderQuiz(){
+  const root = document.getElementById('stageQuiz');
+  const lang = state.lang;
+  if(!state.quizSession){
+    const lv = levelsAvailable();
+    if(lv.length>1){ renderQuizPicker(); return; }
+    initQuizSession(lv[0] || 'medium');
+  }
+  const sess = state.quizSession;
+  const i = state.quizIndex;
+  const item = sess[i];
+  const q = DATA.quiz[item.qi];
+  const answered = state.quizAnswers[i];
+  const correctShown = item.perm.indexOf(q.correct);
+  const dots = sess.map((_,idx)=>`<button class="quiz-dot ${state.quizAnswers[idx]!==undefined?'answered':''} ${idx===i?'current':''}" onclick="goToQuizQuestion(${idx})">${idx+1}</button>`).join('');
+
+  let optionsHtml = '';
+  item.perm.forEach((orig, shown)=>{
+    let cls = 'quiz-option';
+    if(answered!==undefined){
+      if(shown===correctShown) cls += ' correct';
+      else if(shown===answered) cls += ' wrong';
+    }
+    optionsHtml += `<button class="${cls}" onclick="answerQuiz(${shown})" ${answered!==undefined?'disabled':''}>${q.options[lang][orig]}</button>`;
+  });
+
+  let explainHtml = '';
+  if(answered!==undefined){
+    explainHtml = `<div class="quiz-explain">${q.explain[lang]}</div>
+    <button class="quiz-retry-btn" onclick="retryQuestion(${i})">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M3 12a9 9 0 1 1 3 6.7M3 12V7m0 5h5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      ${lang==='vi'?'Trả lời lại câu này':'Answer this again'}
+    </button>`;
+  }
+
+  const isLast = i === sess.length-1;
+  let nextBtn = '';
+  if(answered!==undefined){
+    nextBtn = `<button class="btn" onclick="${isLast?'submitQuiz()':'quizNext()'}">${isLast? t('quizSubmit') : t('quizNext')}</button>`;
+  }
+  const lv = levelOf(q);
+  root.innerHTML = `
+    <div class="quiz-dot-row">${dots}</div>
+    <div class="quiz-progress">${t('quizOf')} ${i+1} / ${sess.length}</div>
+    <span class="level-chip lvl-${lv}">${t('levelName_'+lv)}</span>
+    <div class="quiz-q">${q.q[lang]}</div>
+    <div class="quiz-options">${optionsHtml}</div>
+    ${explainHtml}
+    ${nextBtn}
+  `;
+  renderHeader();
+  renderContinueBar();
+}
+function answerQuiz(shown){
+  state.quizAnswers[state.quizIndex] = shown;
+  renderQuiz();
+}
+function quizNext(){
+  if(state.quizIndex < state.quizSession.length-1){ state.quizIndex++; renderQuiz(); }
+}
+function goToQuizQuestion(idx){
+  state.quizIndex = idx;
+  renderQuiz();
+}
+function retryQuestion(idx){
+  delete state.quizAnswers[idx];
+  const item = state.quizSession[idx];
+  item.perm = makePerm(DATA.quiz[item.qi]);   // reshuffle options on a retry
+  state.quizIndex = idx;
+  renderQuiz();
+}
+function submitQuiz(){
+  state.quizSubmitted = true;
+  state.levelDone[state.quizLevel] = true;
+  state.stage = 'results';
+  renderAll();
+  setTimeout(()=>{ fireConfetti(); fireFireworks(); }, 250);
+}
+function retakeQuiz(){
+  initQuizSession(state.quizLevel || levelsAvailable()[0] || 'medium');   // new shuffle every restart
+  state.stage = 'quiz';
+  renderAll();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+/* ---------------- RESULTS ---------------- */
+function renderResults(){
+  const root = document.getElementById('stageQuiz');
+  const lang = state.lang;
+  const sess = state.quizSession;
+  let correct = 0;
+  sess.forEach((it,idx)=>{ const q=DATA.quiz[it.qi]; if(it.perm[state.quizAnswers[idx]]===q.correct) correct++; });
+
+  let reviewHtml = sess.map((it,idx)=>{
+    const q = DATA.quiz[it.qi];
+    const yourOrig = it.perm[state.quizAnswers[idx]];
+    const ok = yourOrig===q.correct;
+    return `<div class="review-item">
+      <div class="q">${idx+1}. ${q.q[lang]}</div>
+      <div class="${ok?'a-correct':'a-wrong'}">${ok?'✓':'✕'} ${q.options[lang][yourOrig]}</div>
+      ${!ok?`<div class="a-correct">→ ${q.options[lang][q.correct]}</div>`:''}
+    </div>`;
+  }).join('');
+
+  const multi = levelsAvailable().length>1;
+  const canAdv = multi && state.quizLevel==='medium' && !isLevelLocked('advanced');
+  root.innerHTML = `
+    <div class="results">
+      <span class="big-emoji">🎆</span>
+      <h2>${t('resultsTitle')} · ${t('levelName_'+state.quizLevel)}</h2>
+      <div class="score">${correct} / ${sess.length}</div>
+      <div class="congrats">🎉 ${t('congrats')}</div>
+      <div class="results-actions">
+        ${(DATA.exercises&&DATA.exercises.length)?`<button class="btn lotus" onclick="startPractice()">🧩 ${t('tryPractice')}</button>`:''}
+        <button class="btn retake-btn" onclick="retakeQuiz()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M3 12a9 9 0 1 1 3 6.7M3 12V7m0 5h5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          ${t('lvRetake')}
+        </button>
+        ${multi?`<button class="btn secondary" onclick="pickAnotherLevel()">${t('lvOther')}</button>`:''}
+      </div>
+    </div>
+    <div class="review-title">${t('reviewTitle')}</div>
+    ${reviewHtml}
+  `;
+  renderHeader();
+  renderContinueBar();
+}
+
+
+/* ---------------- STAGE: PRACTICE (drag-and-drop + matching) ---------------- */
+function exSession(ex){
+  let S = state.pSess[ex.id];
+  if(!S){
+    const idx = (ex.type==='sort') ? ex.items.map((_,i)=>i) : ex.pairs.map((_,i)=>i);
+    S = state.pSess[ex.id] = {pool:shuffle(idx), placed:{}, selItem:null, selBucket:null, wrong:null, miss:0};
+  }
+  return S;
+}
+function exModel(ex){
+  // unify: buckets (header text) and items (chip text, correct bucket)
+  if(ex.type==='sort') return {buckets:ex.buckets, items:ex.items.map(i=>({t:i.t,b:i.b})), cap:Infinity};
+  return {buckets:ex.pairs.map(p=>p.l), items:ex.pairs.map((p,i)=>({t:p.r,b:i})), cap:1};
+}
+function startPractice(){
+  state.stage='practice'; renderAll(); window.scrollTo({top:0,behavior:'smooth'});
+}
+function backToResults(){ state.stage='results'; renderAll(); window.scrollTo({top:0,behavior:'smooth'}); }
+function goExercise(i){ state.pIndex=i; renderPractice(); }
+function resetExercise(id){ delete state.pSess[id]; delete state.pDone[id]; renderPractice(); }
+function pSelectItem(i){
+  const ex=DATA.exercises[state.pIndex], S=exSession(ex);
+  if(S.placed[i]!==undefined) return;
+  S.view=i;
+  S.selItem = (S.selItem===i) ? null : i;
+  if(S.selItem!==null && S.selBucket!==null){ pTry(S.selItem,S.selBucket); return; }
+  renderPractice();
+}
+function pPlacedTap(ev,i){ const S=exSession(DATA.exercises[state.pIndex]); S.view=i; }
+function pViewOnly(i){ const S=exSession(DATA.exercises[state.pIndex]); S.view=i; renderPractice(); }
+function pSelectBucket(b){
+  const ex=DATA.exercises[state.pIndex], S=exSession(ex), M=exModel(ex);
+  const full = Object.values(S.placed).filter(x=>x===b).length >= M.cap;
+  if(full){ renderPractice(); return; }
+  S.selBucket = (S.selBucket===b) ? null : b;
+  if(S.selBucket!==null && S.selItem!==null){ pTry(S.selItem,S.selBucket); return; }
+  renderPractice();
+}
+function exLabel(S,i){ return String.fromCharCode(65+S.pool.indexOf(i)); }
+function getTip(){
+  let tip=document.getElementById('exTip');
+  if(!tip){ tip=document.createElement('div'); tip.id='exTip'; tip.className='ex-tip'; tip.setAttribute('role','tooltip'); document.body.appendChild(tip); }
+  return tip;
+}
+function hideTip(){ const t=document.getElementById('exTip'); if(t) t.style.display='none'; }
+function pHover(ev,i){
+  if(ev.pointerType && ev.pointerType!=='mouse') return;       // on touch, the reading box is used instead
+  const ex=DATA.exercises[state.pIndex], S=exSession(ex), M=exModel(ex);
+  S.view=i;
+  const txt=exLabel(S,i)+'. '+M.items[i].t[state.lang];
+  const v=document.getElementById('exView'); if(v) v.innerHTML='<b>'+exLabel(S,i)+'.</b> '+M.items[i].t[state.lang];
+  const tip=getTip(); tip.textContent=txt; tip.style.display='block';
+  const r=ev.currentTarget.getBoundingClientRect(), W=window.innerWidth, H=window.innerHeight;
+  const w=Math.min(320,W-16); tip.style.width=w+'px';
+  const h=tip.offsetHeight;
+  let left=Math.min(Math.max(8,r.left+r.width/2-w/2),W-w-8);
+  let top=r.bottom+6; if(top+h>H-8) top=Math.max(8,r.top-h-6);
+  tip.style.left=left+'px'; tip.style.top=top+'px';
+}
+function pHoverOut(){ hideTip(); }
+function pDragStart(ev,i){ try{ ev.dataTransfer.setData('text/plain',String(i)); ev.dataTransfer.effectAllowed='move'; }catch(e){} }
+function pDrop(ev,b){
+  ev.preventDefault();
+  let i=NaN; try{ i=parseInt(ev.dataTransfer.getData('text/plain'),10); }catch(e){}
+  if(isNaN(i)) return;
+  const ex=DATA.exercises[state.pIndex], S=exSession(ex), M=exModel(ex);
+  if(S.placed[i]!==undefined) return;
+  if(Object.values(S.placed).filter(x=>x===b).length >= M.cap) return;
+  pTry(i,b);
+}
+function pTry(i,b){
+  const ex=DATA.exercises[state.pIndex], S=exSession(ex), M=exModel(ex);
+  S.selItem=null; S.selBucket=null;
+  if(M.items[i].b===b){
+    S.placed[i]=b; S.wrong=null;
+    if(Object.keys(S.placed).length===M.items.length){
+      state.pDone[ex.id]=true;
+      if(!state.pCelebrated && DATA.exercises.every(e=>state.pDone[e.id])){ state.pCelebrated=true; setTimeout(()=>{ fireConfetti(); fireFireworks(); },250); }
+    }
+    renderPractice();
+  } else {
+    S.miss++; S.wrong={i:i,b:b};
+    renderPractice();
+    setTimeout(()=>{ if(S.wrong && S.wrong.i===i){ S.wrong=null; renderPractice(); } }, 700);
+  }
+}
+function renderPractice(){
+  hideTip();
+  const root=document.getElementById('stagePractice'), lang=state.lang;
+  const exs=DATA.exercises, ex=exs[state.pIndex], S=exSession(ex), M=exModel(ex);
+  const dots=exs.map((e,k)=>`<button class="quiz-dot ${state.pDone[e.id]?'answered':''} ${k===state.pIndex?'current':''}" onclick="goExercise(${k})" aria-label="${e.id}">${e.id}</button>`).join('');
+  const done=!!state.pDone[ex.id];
+  const L=i=>exLabel(S,i), TX=i=>M.items[i].t[lang];
+  const placedIn=b=>Object.keys(S.placed).filter(i=>S.placed[i]===b).map(Number);
+  const hov=i=>`onpointerenter="pHover(event,${i})" onpointerleave="pHoverOut()"`;
+  const bucketsHtml=M.buckets.map((bk,b)=>{
+    const inside=placedIn(b);
+    const full=inside.length>=M.cap;
+    const isWrong=S.wrong && S.wrong.b===b;
+    const cls=`ex-bucket ${(M.cap===1&&!done)?'row':''} ${S.selBucket===b?'sel':''} ${full?'full':''} ${isWrong?'wrong':''}`;
+    if(done){
+      return `<div class="${cls}"><div class="ex-bhead">${bk[lang]}</div>${inside.map(i=>`<div class="ex-chip ok">✓ <b>${L(i)}.</b> ${TX(i)}</div>`).join('')}</div>`;
+    }
+    const lets=inside.map(i=>`<button class="ex-let ok" ${hov(i)} onclick="pPlacedTap(event,${i})">${L(i)}</button>`).join('');
+    const empty=(M.cap===1&&!inside.length)?`<span class="ex-q">?</span>`:'';
+    return `<div class="${cls}" role="button" tabindex="0" onclick="pSelectBucket(${b})" ondragover="event.preventDefault()" ondrop="pDrop(event,${b})">
+      <div class="ex-bhead">${bk[lang]}</div><div class="ex-slotbox">${lets}${empty}</div></div>`;
+  }).join('');
+  const letters=S.pool.map(i=>{
+    if(S.placed[i]!==undefined) return `<span class="ex-let used" ${hov(i)}>${L(i)}</span>`;
+    const c=['ex-let','pick']; if(S.selItem===i) c.push('sel'); if(S.wrong&&S.wrong.i===i) c.push('wrong');
+    return `<button class="${c.join(' ')}" draggable="true" ondragstart="pDragStart(event,${i})" onclick="pSelectItem(${i})" ${hov(i)} aria-label="${L(i)}">${L(i)}</button>`;
+  }).join('');
+  const viewHtml = (S.view!==undefined && S.view!==null) ? `<b>${L(S.view)}.</b> ${TX(S.view)}` : `<span class="ex-view-empty">${t('practiceViewHint')}</span>`;
+  const hint = S.selItem!==null ? t('practiceSelected') : (S.selBucket!==null ? t('practiceSelectedB') : '');
+  const last = state.pIndex===exs.length-1;
+  const allDone = exs.every(e=>state.pDone[e.id]);
+  root.innerHTML=`
+    <div class="level-intro">${t('practiceTitle')}</div>
+    <div class="level-sub">${t('practiceSub')}</div>
+    <div class="quiz-dot-row">${dots}</div>
+    <div class="ex-title">${ex.id}. ${ex.title[lang]}${ex.head?` <span class="ex-sub">(${ex.head[lang]})</span>`:''}</div>
+    ${done?'':`<div class="ex-view" id="exView" aria-live="polite">${viewHtml}</div>`}
+    <div class="ex-grid ${done?'finished':''}">
+      <div class="ex-left">${bucketsHtml}</div>
+      ${done?'':`<div class="ex-right"><div class="ex-poolhead">${t('practicePool')}</div><div class="ex-letters">${letters}</div></div>`}
+    </div>
+    ${done?'':`<div class="ex-hint" aria-live="polite">${hint}</div>`}
+    ${done?`<div class="ex-done">✅ ${t('practiceDone')}</div>`:''}
+    <div class="ex-miss">${t('practiceMiss')}: ${S.miss}</div>
+    <div class="ex-actions">
+      <button class="btn secondary" onclick="resetExercise('${ex.id}')">${t('practiceAgain')}</button>
+      ${(done && !last)?`<button class="btn" onclick="goExercise(${state.pIndex+1})">${t('practiceNext')}</button>`:''}
+      <button class="btn secondary" onclick="backToResults()">${t('practiceBack')}</button>
+    </div>
+    ${allDone?`<div class="congrats" style="margin-top:14px;text-align:center;">🎉 ${t('practiceAll')}</div>`:''}
+  `;
+  renderHeader(); renderContinueBar();
+}
+
+/* ---------------- CONTINUE BAR ---------------- */
+function renderContinueBar(){
+  const bar = document.getElementById('continueBar');
+  const status = document.getElementById('continueStatus');
+  const btn = document.getElementById('continueBtn');
+  const lang = state.lang;
+
+  if(state.stage==='read'){
+    const total = DATA.sections.length;
+    const readCount = state.readSet.size;
+    status.textContent = `${t('continueReadPrefix')} ${readCount}/${total}`;
+    btn.textContent = t('continueReadBtn');
+    btn.disabled = readCount < total;
+    btn.onclick = ()=>{ state.stage='flash'; renderAll(); window.scrollTo({top:0,behavior:'smooth'}); };
+    bar.style.display='block';
+  } else if(state.stage==='flash'){
+    const total = DATA.flashcards.length;
+    const seen = state.flashSeen.size;
+    status.textContent = `${lang==='vi'?'Đã xem':'Viewed'} ${seen}/${total}`;
+    btn.textContent = t('flashContinue');
+    btn.disabled = seen < total;
+    btn.onclick = ()=>{ state.stage='quiz'; renderAll(); window.scrollTo({top:0,behavior:'smooth'}); };
+    bar.style.display='block';
+  } else {
+    bar.style.display='none';
+  }
+}
+
+/* ---------------- CONFETTI ---------------- */
+function fireConfetti(){
+  const colors = ['#8FB988','#E8A3B0','#E7BA53','#93BEDB','#F3C9D0'];
+  const count = 90;
+  for(let i=0;i<count;i++){
+    const el = document.createElement('div');
+    el.className = 'confetti-piece';
+    const size = 6 + Math.random()*7;
+    el.style.width = size+'px';
+    el.style.height = (size*0.4 + Math.random()*size*0.6)+'px';
+    el.style.left = (Math.random()*100)+'vw';
+    el.style.background = colors[Math.floor(Math.random()*colors.length)];
+    const duration = 2.6 + Math.random()*1.8;
+    const rot = (Math.random()>0.5?1:-1) * (180+Math.random()*360);
+    el.style.setProperty('--rot', rot+'deg');
+    el.style.animationDuration = duration+'s';
+    el.style.animationDelay = (Math.random()*0.5)+'s';
+    document.body.appendChild(el);
+    setTimeout(()=>el.remove(), (duration+0.6)*1000);
+  }
+}
+function fireFireworks(){
+  const colors = ['#8FB988','#E8A3B0','#E7BA53','#93BEDB','#F3C9D0','#fff'];
+  const burstCount = 5;
+  for(let b=0;b<burstCount;b++){
+    setTimeout(()=>{
+      const originX = 12 + Math.random()*76;
+      const originY = 12 + Math.random()*28;
+      const particles = 26;
+      for(let p=0;p<particles;p++){
+        const el = document.createElement('div');
+        el.className = 'spark';
+        const size = 5 + Math.random()*4;
+        el.style.width = size+'px';
+        el.style.height = size+'px';
+        el.style.left = originX+'vw';
+        el.style.top = originY+'vh';
+        el.style.background = colors[Math.floor(Math.random()*colors.length)];
+        const angle = (Math.PI*2)*(p/particles) + Math.random()*0.25;
+        const dist = 55 + Math.random()*75;
+        el.style.setProperty('--dx', (Math.cos(angle)*dist)+'px');
+        el.style.setProperty('--dy', (Math.sin(angle)*dist)+'px');
+        const dur = 0.75 + Math.random()*0.5;
+        el.style.animationDuration = dur+'s';
+        document.body.appendChild(el);
+        setTimeout(()=>el.remove(), dur*1000+120);
+      }
+    }, b*320);
+  }
+}
+
+/* ---------------- MASTER RENDER ---------------- */
+function renderAll(){
+  document.getElementById('stageRead').style.display = state.stage==='read' ? 'block':'none';
+  document.getElementById('stageFlash').style.display = state.stage==='flash' ? 'block':'none';
+  document.getElementById('stageQuiz').style.display = (state.stage==='quiz'||state.stage==='results') ? 'block':'none';
+  document.getElementById('stagePractice').style.display = state.stage==='practice' ? 'block':'none';
+
+  if(state.stage==='read') renderRead();
+  else if(state.stage==='flash') renderFlash();
+  else if(state.stage==='quiz') renderQuiz();
+  else if(state.stage==='results') renderResults();
+  else if(state.stage==='practice') renderPractice();
+
+  renderHeader();
+  renderContinueBar();
+}
+function render(){ renderAll(); }
+
+DATA.sections.forEach(s=>{ s._open = false; });
+render();
+</script>
+</body>
+</html>
